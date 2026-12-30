@@ -17,7 +17,25 @@
 
 **Časté zkratky.** ČR znamená Česká republika, EU Evropská unie a IT informační technologie (*Information Technology*). Číslo předpisu zakončené zkratkou Sb. odkazuje na Sbírku zákonů.
 
-**Jak rozebrat případ u zkoušky?** Nejprve popiš, kdo co udělal, jaké měl oprávnění a co se následně stalo. Potom najdi chráněný zájem a porovnej fakta s jednotlivými podmínkami právní normy. Pokud některý údaj chybí, vysvětli, jak by jeho doplnění změnilo závěr. U útoku na nemocnici se například samostatně řeší vina útočníka, zabezpečení nemocnice i ochrana údajů pacientů.
+### Jak postupovat u zkoušky
+
+**V testu** se řeší i případy ze seminářů. Podle úvodního semináře můžeš použít předpisy. **U ústní odpovědi** začni definicí, vysvětli rozhodující rozdíl a ukaž ho na příkladu.
+
+1. **Skutek.** Kdo co udělal, jaké měl oprávnění a co se stalo?
+2. **Pravidlo.** Který zájem je chráněný? Jaké znaky musí být splněny?
+3. **Důkazy.** Co zadání potvrzuje a co ještě potřebuješ zjistit?
+4. **Závěr.** Vysvětli, jak by se odpověď změnila při změně jednoho faktu.
+
+### Jeden případ ze čtyř pohledů
+
+Útočník zašifroval záznamy pacientů v nemocnici a pod hrozbou zveřejnění diagnóz žádá výkupné.
+
+| Otázka | Co rozhoduje |
+|--------|----------------------|
+| Co udělal pachatel? | Neoprávněně změnil data (§ 230). Hrozbou těžké újmy může vynucovat platbu (§ 175). |
+| Co musí řešit nemocnice? | Obnovu péče, rozsah incidentu a povinnost hlášení podle svého režimu (okruh 9). |
+| Co hrozí pacientům? | Už ztráta přístupu k dokumentaci může ohrozit léčbu. Únik dat se ověřuje zvlášť (okruh 11). |
+| Co bude potřeba doložit? | Časovou osu výpadku, záznamy přístupů, změny souborů a zprávu s požadavkem na platbu (okruh 8). |
 
 ---
 
@@ -35,11 +53,11 @@ Kyberkriminalita zahrnuje trestné činy, při nichž má významnou roli výpo�
 | Prostředí | V digitálním prostoru probíhá protiprávní jednání. | Ve veřejné diskusi někdo podněcuje k násilí. |
 | Nástroj | Technika umožní provést nebo rozšířit čin. | Falešný e-shop vybírá zálohy za neexistující zboží. |
 
-**V užším pojetí** sem patří jednání závislá na existenci počítačů, například zásah do programu. **V širším pojetí** také tradiční delikty usnadněné technikou, například podvod. Role se překrývají, když pachatel ovládne účet a jeho prostřednictvím podvede kontakty majitele. Samotná krádež notebooku kvůli prodeji hardwaru je běžnou krádeží movité věci.
+**Užší pojetí** zahrnuje činy závislé na počítači, třeba zásah do programu. **Širší pojetí** zahrnuje i tradiční delikty usnadněné technikou. Při převzetí účtu a podvedení jeho kontaktů se obě kategorie prolínají. Krádež notebooku kvůli prodeji hardwaru je běžná krádež movité věci.
 
 ### Počítačový systém, data a software
 
-Podle § 136a trestního zákoníku (TZ) může systém tvořit jediné zařízení i skupina propojených či přidružených zařízení. Alespoň jedno podle programu automaticky zpracovává data. Vymezení zahrnuje také data, která zařízení ukládá, zpracovává, vyhledává či přenáší pro svůj provoz, používání, ochranu a údržbu. Patří sem i chytrý telefon nebo průmyslová řídicí jednotka.
+Podle § 136a trestního zákoníku (TZ) tvoří **počítačový systém** jedno či více propojených nebo přidružených zařízení. Alespoň jedno automaticky zpracovává data podle programu. Patří sem i data sloužící k provozu, používání, ochraně a údržbě systému. Příkladem je telefon nebo průmyslová řídicí jednotka.
 
 - **Hardware** je fyzická část. Disk je nosič, soubor je obsah. Smazáním souboru může vzniknout škoda i na dokonale funkčním disku.
 - **Data** jsou strojově zpracovatelným vyjádřením skutečností, informací či pojmů. Číslo 38,5 získá význam až s kontextem, například jako teplota konkrétního pacienta.
@@ -49,13 +67,13 @@ Podle § 136a trestního zákoníku (TZ) může systém tvořit jediné zaříze
 
 Zákon o kybernetické bezpečnosti (ZKB) chápe kyberprostor jako digitální prostředí, v němž informace vznikají, zpracovávají se a vyměňují prostřednictvím informačních systémů, služeb a sítí elektronických komunikací. Zahrnuje i uzavřené podnikové sítě.
 
-Fyzickou vrstvu tvoří zařízení a přenosové trasy. Logická vrstva zajišťuje adresaci, směrování a komunikaci pomocí protokolů. Nad ní fungují služby, účty a vztahy uživatelů. Jeden člověk může mít více účtů a jednu IP adresu (adresu podle protokolu *Internet Protocol*) může sdílet mnoho lidí. Při dokazování se musí tyto vrstvy propojit.
+**Fyzickou vrstvu** tvoří zařízení a přenosové trasy. **Logická vrstva** zajišťuje adresaci a směrování. Nad nimi fungují služby a uživatelské účty. Jednu IP adresu (*Internet Protocol*) může sdílet mnoho lidí a jeden člověk může používat více účtů.
 
 | Znak | Důsledek |
 |---|---|
-| Decentralizovanost | Samostatné sítě spolupracují bez jediného provozovatele celého internetu. Důkazy bývají u více subjektů. |
-| Globálnost | Místo jednání, infrastruktura a poškozený mohou ležet ve třech státech. |
-| Otevřenost | Společné protokoly umožňují vznik nových služeb. Oprávnění k přístupu určují pravidla konkrétní služby. |
+| Decentralizovanost | Sítě mohou fungovat samostatně. Důkazy bývají rozptýlené mezi více provozovatelů. |
+| Globálnost | Služba je dostupná přes hranice. Pachatel, server a poškozený mohou být ve třech státech. |
+| Otevřenost | Společné protokoly usnadňují vznik služeb. Každá služba musí vymezit oprávnění k přístupu. |
 | Interaktivita | Příjemce se může hned stát šiřitelem. Kopie mohou přetrvat po odstranění originálu. |
 
 **Surface web** tvoří běžně indexované stránky. **Deep web** zahrnuje neindexovaný obsah, třeba internetové bankovnictví. **Dark web** je záměrně skrytá část dostupná zvláštními prostředky. Samotná neveřejnost obsahu nevypovídá o jeho zákonnosti.
@@ -83,19 +101,23 @@ Trestní zákoník (TZ) určuje, kdy se na čin použije české trestní právo
 | Teritorialita (§ 4 TZ) | Místo jednání nebo následku | Stačí i část jednání v ČR nebo zdejší porušení či ohrožení chráněného zájmu, včetně zamýšleného následku. |
 | Registrace (§ 5) | Česká registrace plavidla či letadla | Uplatní se i mimo ČR. Registrace domény .cz má jiný význam. |
 | Aktivní personalita (§ 6) | Pachatel | Český občan nebo osoba bez státní příslušnosti s trvalým pobytem v ČR jedná v cizině. |
-| Pasivní personalita (§ 7 odst. 2) | Poškozený | U činu v cizině proti českému občanu či uvedenému apatridovi se řeší i trestnost v místě činu nebo místo mimo trestní pravomoc. |
+| Pasivní personalita (§ 7 odst. 2) | Poškozený | U činu proti českému občanu nebo osobě bez občanství s trvalým pobytem v ČR se vyžaduje i trestnost v místě činu, ledaže místo nepodléhá žádné trestní pravomoci. |
 | Ochrana | Zásadní zájem státu | U vyjmenovaných činů, například vyzvědačství, chrání stát své zájmy i proti jednání cizince v zahraničí. |
 | Univerzalita | Povaha zvlášť závažného činu | Například genocidu lze za zákonných podmínek stíhat bez obvyklé územní či osobní vazby. |
 
 U veřejného práva se uplatňuje **lex fori**, tedy právo rozhodujícího státu. Český trestní soud postupuje podle českých procesních pravidel a zkoumá působnost českého TZ. Cizí právo může mít význam například při ověřování oboustranné trestnosti.
 
-V soukromém právu může český soud použít cizí hmotné právo. **Hraniční určovatel** je skutečnost, podle níž kolizní norma zvolí právní řád. U smluv podle Říma I se zkoumá volba práva, druh smlouvy a obvyklé bydliště příslušné strany. Obchodník zaměřující se na české spotřebitele je volbou práva nemůže připravit o závaznou ochranu, kterou by jinak měli. U deliktů podle Říma II je obecným východiskem místo přímé škody. Zásahy do soukromí a osobnostních práv jsou z jeho působnosti vyňaty. Příslušnost soudů v občanských a obchodních věcech v EU řeší zejména Brusel I bis.
+V **soukromém právu** může český soud použít cizí právo. Hraniční určovatel je vazba, podle které kolizní norma vybírá právní řád.
+
+- **Řím I – smlouvy.** Rozhoduje volba práva, případně typ smlouvy a obvyklé bydliště příslušné strany. Volbou práva obchodník cíleně prodávající do ČR nemůže českého spotřebitele zbavit jinak závazné ochrany.
+- **Řím II – mimosmluvní závazky.** U deliktů se zpravidla vychází z místa přímé škody. Zásahy do soukromí a osobnostních práv jsou vyňaty.
+- **Brusel I bis – soud.** Určuje zejména, ve kterém státě EU lze vést občanský či obchodní spor.
 
 ### Proč je potřeba harmonizace?
 
 Budapešťská úmluva spojuje společné vymezení trestných činů, procesní prostředky pro elektronické důkazy a mezinárodní spolupráci. Směrnice 2013/40/EU sbližuje postih útoků na informační systémy v členských státech. Směrnici stát převádí do svého práva, nařízení EU se použije přímo. Sbližování usnadňuje spolupráci zejména tam, kde oba státy musí jednání považovat za trestné.
 
-**Příklad.** Pachatel ze zahraničí vyřadí objednávkový systém české nemocnice provozovaný v zahraničním cloudu. České působnosti nasvědčuje dopad na systém a službu v ČR. Získání záznamů od zahraničního poskytovatele je další, procesní otázka.
+**Případ ze semináře.** Bývalý zaměstnanec z ČR stáhl z německého cloudu databázi klientů a smazal logy. Jednání v ČR zakládá českou působnost. Umístění dat ovlivní získání důkazů. U přístupu zkoumej zánik oprávnění, u smazání zásah do dat.
 
 ---
 
@@ -103,11 +125,12 @@ Budapešťská úmluva spojuje společné vymezení trestných činů, procesní
 
 ## 3. Základy trestní odpovědnosti a trestního práva hmotného
 
-Trestní zákoník (TZ) je základním předpisem trestního práva hmotného. Trestní právo hmotné určuje, co je trestné a jaké sankce lze uložit. Trestní řád (TŘ) upravuje postup při zjišťování viny a rozhodování. Čin se posuzuje podle zákona účinného v době spáchání, pozdější úprava se použije, je-li pro pachatele příznivější.
+**Trestní zákoník (TZ)** určuje, co je trestné a jaké sankce lze uložit. **Trestní řád (TŘ)** upravuje, jak se postupuje při dokazování a rozhodování. Čin se posuzuje podle zákona účinného v době spáchání. Pozdější zákon se použije, je-li pro pachatele příznivější.
 
 ### Skutková podstata
 
-Formálně musí jít o protiprávní čin, který zákon označuje za trestný a který naplňuje zákonné znaky. Materiální hledisko se projevuje **subsidiaritou trestní represe** (§ 12 odst. 2 TZ). Trestní odpovědnost se uplatní ve společensky škodlivých případech, kde nestačí odpovědnost podle jiného předpisu. Sama možnost civilní žaloby trestní odpovědnost nevylučuje.
+- **Formální stránka.** Protiprávní čin musí naplnit všechny zákonné znaky trestného činu.
+- **Materiální hledisko.** Podle zásady subsidiarity trestní represe (§ 12 odst. 2 TZ) musí být případ společensky škodlivý natolik, že jiná právní odpovědnost nestačí. Možnost podat civilní žalobu sama o sobě trestní odpovědnost nevylučuje.
 
 | Znak | Otázka | Úmyslné smazání cizí databáze |
 |---|---|---|
@@ -118,7 +141,9 @@ Formálně musí jít o protiprávní čin, který zákon označuje za trestný 
 
 Jednáním může být i opomenutí tam, kde měl pachatel zvláštní povinnost konat. Výše škody, motiv nebo zvláštní účel se dokazují jako znak tehdy, když je příslušná skutková podstata vyžaduje. **Kvalifikovaná skutková podstata** přidává okolnost odůvodňující přísnější postih, například značnou škodu.
 
-Trestní odpovědnost fyzické osoby začíná dovršením 15 let. U mladistvých do 18 let se navíc hodnotí rozumová a mravní vyspělost. Nepříčetnost znamená, že pro duševní poruchu v době činu člověk nemohl rozpoznat jeho protiprávnost nebo ovládat své jednání. Za podmínek zvláštního zákona lze čin přičíst i právnické osobě.
+Trestní odpovědnost fyzické osoby začíná dovršením 15 let. U mladistvých do 18 let se navíc hodnotí rozumová a mravní vyspělost.
+
+Nepříčetnost znamená, že pro duševní poruchu v době činu člověk nemohl rozpoznat jeho protiprávnost nebo ovládat své jednání. Za podmínek zvláštního zákona lze čin přičíst i právnické osobě.
 
 ### Zavinění podle § 15 a § 16 TZ
 
@@ -131,11 +156,20 @@ Trestní odpovědnost fyzické osoby začíná dovršením 15 let. U mladistvýc
 
 **Hrubá nedbalost** vyjadřuje intenzitu nedbalosti. Přístup pachatele k náležité opatrnosti svědčí o zřejmé bezohlednosti vůči chráněným zájmům. Vysoká škoda sama tento závěr nedokazuje. Rozhodují i varování, kvalifikace, dostupné kontroly a okolnosti rozhodování. Nedbalost postačí pouze tam, kde to zákon výslovně stanoví.
 
-### Stadia, sankce a protiprávnost
+**Jak odlišit dvě podobné odpovědi?** Oba správci věděli, že mohou zničit data. První se se ztrátou smířil (nepřímý úmysl). Druhý bezdůvodně věřil, že ji systém zastaví (vědomá nedbalost). Pro § 232 se u druhého ještě zkoumá hrubost nedbalosti, porušená povinnost a škoda.
+
+### Stadia a druhy trestných činů
 
 - **Příprava** vytváří podmínky pro zvlášť závažný zločin a je trestná jen při výslovném stanovení. **Pokus** je úmyslné jednání bezprostředně směřující k dokonání, které nenastalo. **Dokonání** vyžaduje naplnění všech znaků.
 - **Přečiny** zahrnují všechny nedbalostní činy a úmyslné činy s horní hranicí odnětí svobody do pěti let včetně. Ostatní jsou zločiny, při horní hranici nejméně deset let jde u úmyslných činů o zvlášť závažné zločiny.
-- **Tresty** zahrnují například odnětí svobody, peněžitý trest, zákaz činnosti či propadnutí věci. Soud zvažuje závažnost, osobu pachatele, náhradu škody i přitěžující okolnosti. **Ochranná opatření** sledují zejména ochranu společnosti, příkladem je zabrání věci nebo ochranné léčení.
+
+### Tresty a ochranná opatření
+
+**Trestem** může být odnětí svobody, peněžitý trest, zákaz činnosti či propadnutí věci. Soud hodnotí závažnost, osobu pachatele i polehčující a přitěžující okolnosti. Zohlední například dobrovolnou náhradu škody nebo promyšlený postup.
+
+**Ochranná opatření** slouží zejména k ochraně společnosti. Příkladem je zabrání věci nebo ochranné léčení.
+
+### Okolnosti vylučující protiprávnost
 
 | Okolnost | Podmínky a hranice |
 |---|---|
@@ -147,20 +181,28 @@ Trestní odpovědnost fyzické osoby začíná dovršením 15 let. U mladistvýc
 
 **Příklad.** Firma povolila bezpečnostní test výukové aplikace. Při posuzování zásahu do ostrého systému se zkoumá rozsah pověření, oprávnění toho, kdo jej vydal, a vztah testera k následku. Název pracovní pozice sám rozsah souhlasu neurčuje.
 
+**Simulovaný phishing.** Při testu zaměstnanců posuď schválený rozsah, míru stresu, zacházení s osobními údaji a dodržení interních pravidel. Pro náhradu újmy je třeba určit konkrétní porušení povinnosti, vznik újmy a jejich příčinnou souvislost. Rozliš jednání zaměstnavatele a externího testera.
+
 ---
 
 <div style="break-before: page; page-break-before: always;"></div>
 
 ## 4. Trestné činy proti důvěrnosti, integritě a dostupnosti dat
 
-**Důvěrnost** znamená, že informace poznají jen oprávnění lidé. **Integrita** znamená zachování správnosti a úplnosti dat a ochranu před neoprávněnou změnou. **Dostupnost** znamená, že oprávněný uživatel může službu nebo data využít v potřebném okamžiku. U nemocničního záznamu těmto porušením odpovídá únik diagnózy, změna dávky léku a nemožnost záznam otevřít.
+**Trojice CIA** (*Confidentiality, Integrity, Availability*) popisuje tři vlastnosti, které mohou být zasaženy nezávisle na sobě.
+
+| Vlastnost | Otázka | Příklad z nemocnice |
+|-------|-----------|-----------|
+| Důvěrnost | Kdo mohl data číst? | Únik diagnózy. |
+| Integrita | Zůstala data správná a úplná? | Neoprávněná změna dávky léku. |
+| Dostupnost | Lze data použít včas? | Lékař neotevře kartu pacienta. |
 
 ### Rozlišení § 230 až 232 trestního zákoníku (TZ)
 
 | Ustanovení | Co musí být prokázáno | Kdy může být čin dokonán |
 |---|---|---|
 | § 230 odst. 1 – přístup | Překonání bezpečnostního opatření, díky kterému pachatel neoprávněně získá přístup k systému nebo části. | Už přístupem, i když pachatel nic nesmaže. |
-| § 230 odst. 2 – zásah | Například neoprávněné užití, změna, zničení, potlačení či padělání dat nebo jiný zásah do softwaru či hardwaru. | Provedením zásahu. Překonání zabezpečení zde není podmínkou. |
+| § 230 odst. 2 – zásah | Například neoprávněné užití, vložení, přenos, změna, zničení, potlačení či padělání dat nebo zásah do softwaru či hardwaru. | Provedením zásahu. Překonání zabezpečení zde není podmínkou. |
 | § 231 – nástroje a přístupové údaje | Zákonem popsané nakládání s prostředkem a konkrétní úmysl, aby byl použit k vymezenému činu podle § 182 odst. 1 písm. b), c) nebo § 230 odst. 1 či 2. | Již výrobou, nabízením, prodejem, opatřením nebo přechováváním při splnění dalších znaků. |
 | § 232 – nedbalostní zásah | Hrubá nedbalost, porušení konkrétní povinnosti, zákonem popsaný zásah a příčinně spojená značná škoda na cizím majetku. | Až vznikem požadované škody, nejméně 1 milion Kč. |
 
@@ -168,7 +210,7 @@ U § 231 se rozlišuje prostředek vytvořený nebo přizpůsobený k neoprávn�
 
 U § 232 může povinnost vyplývat ze zaměstnání, povolání, postavení, funkce, zákona či smlouvy. Jestliže správce přes opakovaná upozornění poruší závazný postup a zničí data, je nutné doložit také výši škody a spojení mezi porušením a ztrátou. Důležité je zjistit, co by se stalo při dodržení postupu.
 
-### Malware a síťové útoky
+### Jak rozlišit druhy škodlivého kódu (malwaru)?
 
 | Pojem | Rozlišovací znak | Typický dopad |
 |---|---|---|
@@ -180,13 +222,19 @@ U § 232 může povinnost vyplývat ze zaměstnání, povolání, postavení, fu
 | Keylogger | Zaznamenává stisky kláves. | Únik zpráv a přihlašovacích údajů. |
 | Rootkit | Skrývá přítomnost či činnost škodlivých komponent. | Ztížené odhalení a obnova důvěry v systém. |
 
-Kategorie se překrývají. Trojský kůň popisuje způsob, jak program působí na uživatele, zatímco spyware popisuje jeho funkci.
+Kategorie se překrývají. Trojský kůň může například skrývat spyware.
+
+### Síťové útoky a jejich dopad
 
 - **DoS** (*Denial of Service*, odepření služby) vyčerpá zdroje potřebné pro službu. **DDoS** (*Distributed Denial of Service*, distribuované odepření služby) zapojuje mnoho zdrojů současně, často síť ovládaných zařízení zvanou botnet. Výpadek může nastat i při zachování všech dat.
 - **Sniffing** je zachycování síťového provozu. Oprávněná diagnostika a úmyslné porušení tajemství cizího přenosu se liší rozsahem oprávnění a povahou zachycených dat.
 - **Man-in-the-Middle (MITM)** označuje prostředníka, přes kterého komunikují dvě strany v domnění, že komunikují přímo. Může obsah číst či měnit. Proto je vedle šifrování důležité ověřit identitu protistrany.
 
-**Příklad.** Zaměstnanec se přihlásí vlastním účtem a úmyslně vymaže cizí zakázky mimo rozsah pracovního pověření. Pro § 230 odst. 1 chybí údaj o překonání ochrany. Odstavec 2 lze zvažovat přímo kvůli neoprávněnému smazání.
+### Tři případy, kde rozhoduje oprávnění
+
+- **Vlastní účet.** Zaměstnanec se oprávněně přihlásí a úmyslně smaže cizí zakázky mimo rozsah pověření. Zkoumej § 230 odst. 2. Překonání ochrany ze zadání neplyne.
+- **Falešný správce.** Petr se vlastním elektronickým podpisem zaregistruje jako zástupce cizí firmy. Podpis prokazuje jeho totožnost. Oprávnění jednat za firmu musí doložit zvlášť. Pokud nepravdivým formulářem obešel kontrolu přístupu, může naplnit § 230 odst. 1 i přes slabé zabezpečení.
+- **Politický protest.** Aktivisté vyřadí web úřadu na 18 hodin. Rozhoduje neoprávněný zásah a úmysl omezit funkčnost (§ 230 odst. 2 a 3). Politická pohnutka vysvětluje motiv, sama nedává oprávnění službu vyřadit.
 
 ---
 
@@ -212,7 +260,7 @@ Podle **§ 120 TZ** může omyl vzniknout i zásahem do programu, technického v
 
 ### Typické online podvody
 
-- **Phishing, smishing a vishing** využívají falešnou identitu v elektronické zprávě, SMS (*Short Message Service*, služba krátkých textových zpráv) či hovoru. Oběť může prozradit údaje nebo sama potvrdit platbu. Získání údajů a způsobení škody jsou odlišné okamžiky.
+- **Phishing** využívá podvodné zprávy či stránky. **Smishing** cílí přes SMS (*Short Message Service*, služba krátkých textových zpráv), **vishing** přes hovor. Oběť může prozradit údaje nebo sama potvrdit platbu.
 - **Falešný e-shop nebo inzerát** láká k platbě předem. Pro trestní posouzení je zásadní, zda prodávající už při přijetí peněz zamýšlel nedodat zboží. Pozdější platební potíže samy původní úmysl nedokazují.
 - **Zálohový podvod** slibuje dědictví či odměnu po zaplacení poplatku. U romantického podvodu vyvolává důvěru předstíraný vztah, u investičního podvodu fiktivní výnosy.
 - **Blagging** využívá smyšlenou záminku a předstíranou autoritu k získání informací. Podvodná změna fakturačních údajů zase využívá důvěru ve známý obchodní vztah.
@@ -227,7 +275,11 @@ Podle **§ 120 TZ** může omyl vzniknout i zásahem do programu, technického v
 
 **Skimming** znamená kopírování údajů z magnetického proužku karty. Při rozboru odděl získání údajů, vytvoření kopie a výběr hotovosti. U digitálních údajů záleží na tom, zda v dané podobě skutečně plní funkci platebního prostředku.
 
-Zákon zahrnuje i prostředky umožňující převod virtuálních aktiv používaných místo peněz. U kryptoměny odliš hodnotu samotnou, veřejnou adresu a prostředek umožňující převod autorizovat. Znalost veřejné adresy sama oprávnění k převodu nedává. Nařízení o trzích kryptoaktiv (MiCA, *Markets in Crypto-Assets Regulation*) upravuje zejména vydávání kryptoaktiv a poskytování souvisejících služeb. Trestní odpovědnost za vylákání investice se posuzuje podle konkrétního jednání.
+Zákon zahrnuje i prostředky umožňující převod virtuálních aktiv používaných místo peněz. U kryptoměny odliš hodnotu samotnou, veřejnou adresu a prostředek umožňující převod autorizovat. Znalost veřejné adresy sama oprávnění k převodu nedává.
+
+Nařízení o trzích kryptoaktiv (MiCA, *Markets in Crypto-Assets Regulation*) upravuje zejména vydávání kryptoaktiv a poskytování souvisejících služeb. Trestní odpovědnost za vylákání investice se posuzuje podle konkrétního jednání.
+
+**Příklad z bazaru.** Prodávající uvěří, že potvrzuje přijetí peněz. Ve skutečnosti schválí odchozí platbu 12 000 Kč. U § 209 vysvětli omyl, převod, škodu i obohacení. Pokud pachatel získal jen údaje ke kartě, zjišťuj, zda už tvoří platební prostředek podle § 234 a jak daleko jednání dospělo.
 
 ---
 
@@ -247,7 +299,9 @@ Dítětem je v trestním zákoníku (TZ) obecně osoba mladší 18 let. Někter�
 
 **Kybergrooming** je postupná manipulace, při níž pachatel získává důvěru dítěte a může ho izolovat od podpory okolí. Jde o popis chování. Pro § 193b se musí zvlášť prokázat návrh setkání, věk a účel.
 
-**Sexting** je elektronické sdílení intimních textů nebo obrazových materiálů. Hodnotí se obsah, věk, dobrovolnost, způsob vzniku i další šíření. Intimní snímek nemusí naplnit znaky pornografického díla. Souhlas s odesláním jedné osobě nezahrnuje automaticky souhlas se zveřejněním. U materiálu splňujícího znaky dětské pornografie nelze jeho šíření ospravedlnit pouhým souhlasem dítěte.
+**Sexting** je elektronické sdílení intimních textů nebo obrazových materiálů. Hodnotí se obsah, věk, dobrovolnost, způsob vzniku i další šíření. Intimní snímek nemusí naplnit znaky pornografického díla.
+
+Souhlas s odesláním jedné osobě nezahrnuje automaticky souhlas se zveřejněním. U materiálu splňujícího znaky dětské pornografie nelze jeho šíření ospravedlnit pouhým souhlasem dítěte.
 
 ### Kyberšikana, násilí a nenávist
 
@@ -257,7 +311,7 @@ Kyberšikana je cílené ubližování prostřednictvím technologií, zpravidla
 - **Nebezpečné vyhrožování (§ 353)** spočívá v hrozbě usmrcením, těžkou újmou na zdraví nebo jinou těžkou újmou způsobem způsobilým vyvolat důvodnou obavu. Posuzuje se kontext a vztah osob.
 - **Nebezpečné pronásledování (§ 354)** vyžaduje dlouhodobost a způsobilost vzbudit důvodnou obavu o život či zdraví vlastní nebo blízkých. Projevem může být vytrvalé elektronické kontaktování nebo omezování běžného života.
 - **Pomluva (§ 184)** vyžaduje nepravdivý údaj schopný značnou měrou poškodit vážnost člověka. Rozlišuj ověřitelné tvrzení o skutečnosti a hodnotící úsudek.
-- **Nenávistná kriminalita** zahrnuje trestné činy s předsudečnou pohnutkou i samostatné projevy, například veřejné hanobení skupiny (§ 355) či podněcování k nenávisti nebo omezování práv (§ 356). Rozhoduje obsah, cílová skupina, pohnutka a případně veřejnost projevu. Veřejný příspěvek a soukromá zpráva mají odlišné publikum.
+- **Nenávistná kriminalita (hate crime)** zahrnuje i činy motivované předsudkem. U veřejného projevu odliš hanobení skupiny (§ 355) od podněcování ostatních k nenávisti či omezování práv (§ 356). Zkoumej chráněnou skupinu, obsah, pohnutku a publikum.
 
 **Příklad.** Opakované zprávy bývalého partnera mohou naplnit pronásledování při splnění požadavku dlouhodobosti a důvodné obavy. Pokud navíc pod hrozbou zveřejnění fotografií vynucuje návrat do vztahu, přistupuje otázka vydírání. Skutečné zveřejnění se hodnotí samostatně.
 
@@ -278,7 +332,12 @@ Trestní zákoník (TZ) chrání soukromí i při přenosu zpráv, uchovávání
 | Pracovník úřadu vynese osobní údaje ze spisu. | § 180 TZ | Odkud údaje pocházely a jakou vážnou újmu jednání způsobilo? |
 | Někdo překoná zabezpečení schránky. | § 230 TZ | Jak získal přístup a co následně udělal s daty? |
 
-**§ 182 – dopravované zprávy.** Ochrana zahrnuje text, hlas, obraz i jiné datové zprávy přiřaditelné příjemci a neveřejné přenosy do systému, z něj či uvnitř systému. Další varianta postihuje prozrazení či využití tajemství ze zprávy neurčené pachateli se zvláštním úmyslem způsobit škodu nebo získat neoprávněný prospěch. Přísnější postih může souviset s členstvím v organizované skupině, zvlášť závažným následkem nebo postavením úřední osoby. Zvláštní úprava platí pro zaměstnance provozovatelů komunikačních služeb či systémů a další osoby vykonávající komunikační činnosti, které zneužijí přístup ke komunikaci.
+**§ 182 – dopravované zprávy**
+
+- Chrání text, hlas, obraz i jiné zprávy přiřaditelné příjemci a neveřejné přenosy do systému, z něj či uvnitř systému.
+- Kdo tajemství z cizí zprávy prozradí nebo využije, odpovídá podle odst. 2 při úmyslu způsobit škodu nebo získat neoprávněný prospěch.
+- Přísnější postih může souviset s členstvím v organizované skupině, výší škody nebo postavením úřední osoby.
+- U zaměstnance poskytovatele internetu (ISP, *Internet Service Provider*) se zkoumá také odst. 5. Může například úmyslně umožnit odposlech jiné osobě, pozměnit zprávu nebo ji zadržet.
 
 **§ 183 – uložené dokumenty.** Chrání tajemství soukromě uchovávaných písemností, fotografií, filmů, záznamů a dat. Zákon vyžaduje zveřejnění, zpřístupnění třetí osobě či jiné použití. Při pouhém zjištění, že někdo otevřel složku, proto chybí informace o dalším nakládání. Zpřístupnění jediné další osobě může stačit.
 
@@ -291,7 +350,9 @@ Vážnou újmu může představovat konkrétní závažný zásah do rodinného 
 
 ### Ústavní a civilní ochrana
 
-Čl. 7 Listiny základních práv a svobod zaručuje nedotknutelnost osoby a soukromí. Čl. 10 chrání důstojnost, čest, pověst, jméno, soukromý a rodinný život i člověka před neoprávněným nakládáním s údaji. Čl. 13 chrání tajemství písemností, záznamů a komunikace.
+- **Čl. 7 Listiny základních práv a svobod** chrání nedotknutelnost osoby a soukromí.
+- **Čl. 10** chrání důstojnost, čest, pověst, jméno, soukromý a rodinný život i člověka před neoprávněným nakládáním s údaji.
+- **Čl. 13** chrání tajemství písemností, záznamů a komunikace.
 
 Občanský zákoník (OZ) v § 81 a násl. umožňuje požadovat ukončení zásahu a odstranění následků, například stažení fotografie. Podle okolností přichází v úvahu omluva a peněžité zadostiučinění. Zachycení podoby a její šíření jsou samostatné úkony. I zákonná výjimka pro zpravodajství nebo ochranu práv má hranici v přiměřenosti použití.
 
@@ -307,7 +368,7 @@ Občanský zákoník (OZ) v § 81 a násl. umožňuje požadovat ukončení zás
 
 Digitální stopou může být obsah zprávy, záznam přihlášení, čas změny souboru, údaj o platbě nebo stav operační paměti. Její informační obsah je nehmotný a snadno kopírovatelný. Původní záznam přitom může rychle zmizet přepsáním logu, vypnutím zařízení nebo uplynutím doby uchování u poskytovatele.
 
-1. **Určit zdroj a pomíjivost.** Paměť může zmizet vypnutím, logy rotací. Proto se včas řeší uchování konkrétních dat a právní titul k jejich získání.
+1. **Určit zdroj a pomíjivost.** Vypnutím se ztratí obsah operační paměti. Staré logy se průběžně přepisují. Urči, co je třeba uchovat a kdo k tomu má oprávnění.
 2. **Zachovat kontext.** Eviduje se původ, čas včetně pásma, osoba provádějící úkon, způsob získání a následná předání. U zprávy má význam i hlavička a okolní konverzace.
 3. **Zajistit integritu.** Pro analýzu se používá pracovní kopie. Porovnání kontrolních otisků pomáhá prokázat shodu s okamžikem zajištění. Pravdivost původního obsahu nebo totožnost autora musí doložit další důkazy.
 4. **Ověřit závěr z více zdrojů.** Čas přihlášení se porovná s přidělením IP adresy, údaji zařízení, použitím účtu a finančními toky. Sdílená síť, převzatý účet i nepřesné hodiny mohou výklad změnit.
@@ -319,16 +380,22 @@ Trestní řád (TŘ) upravuje postup při vyšetřování i rozhodování soudu.
 | Fáze | Účel a výsledek |
 |---|---|
 | Prověřování | Policie ověřuje podezření, přijímá vysvětlení, zajišťuje stopy a vyžaduje odborné posouzení. Věc může být odložena nebo předána jinému orgánu. |
-| Zahájení stíhání (§ 160 TŘ) | Zjištěné skutečnosti nasvědčují trestnému činu a dostatečně odůvodňují závěr, že jej spáchala určitá osoba. Usnesení vymezí skutek i právní kvalifikaci. Obviněný může využít procesní práva včetně obhájce a stížnosti. |
+| Zahájení stíhání (§ 160 TŘ) | Zjištění nasvědčují trestnému činu a dostatečně odůvodňují závěr, že jej spáchala určitá osoba. Usnesení vymezí skutek i právní kvalifikaci. |
 | Vyšetřování | Policie pod dozorem státního zástupce doplňuje důkazy. Přichází v úvahu zastavení, odklon, dohoda o vině a trestu nebo obžaloba podaná státním zástupcem. |
 | Řízení před soudem | Soud přezkoumá obžalobu, případně ji předběžně projedná. V hlavním líčení provádí a hodnotí důkazy a rozhoduje o vině, trestu a případně náhradě škody. |
-| Přezkum a výkon | Stížnost směřuje proti přípustným usnesením, odvolání proti rozsudku první instance, odpor proti trestnímu příkazu. Mimořádnými prostředky jsou dovolání, obnova řízení a stížnost pro porušení zákona. Vykonatelné rozhodnutí se následně realizuje. |
+| Přezkum a výkon | Řádné opravné prostředky umožní přezkum před právní mocí. Po splnění podmínek vykonatelnosti se rozhodnutí vykoná. |
+
+**Co mění sdělení obvinění?** Stíhání se vede proti konkrétní osobě pro určitý skutek. Obviněný smí mlčet, zvolit si obhájce, navrhovat důkazy a podat stížnost. K obžalobě musí výsledky vyšetřování odůvodňovat řízení před soudem.
+
+**Opravné prostředky.** Proti usnesení může být přípustná stížnost, proti rozsudku první instance odvolání a proti trestnímu příkazu odpor. Mimořádné prostředky jsou dovolání, obnova řízení a stížnost pro porušení zákona.
+
+---
 
 ### Jak se získávají data
 
 Vydání věci (§ 78 TŘ) a odnětí věci (§ 79) mohou zajistit zařízení. Příkaz k uchování dat (§ 7b) chrání vymezená data před změnou či ztrátou. Pro získání jejich obsahu je nutné samostatné oprávnění.
 
-- **Odposlech a záznam telekomunikačního provozu (§ 88)** zachycuje obsah probíhající komunikace. Zákon omezuje okruh trestných činů, vyžaduje očekávaný důkazní přínos a obtížnou dosažitelnost účelu jinak. V přípravném řízení jej standardně nařizuje soudce na návrh státního zástupce. Příkaz musí být odůvodněný a časově omezený.
+- **Odposlech (§ 88)** zachytí obsah probíhající komunikace. Je přípustný u vymezených činů, pokud má přinést významné poznatky a jinak by se účelu dosáhlo jen obtížně. V přípravném řízení jej nařizuje soudce na návrh státního zástupce. Příkaz odůvodní a vydá nejvýše na čtyři měsíce s možností zákonného prodloužení.
 - **Údaje o provozu (§ 88a)** pomáhají zjistit například kdo, kdy a s kým komunikoval. Podléhají vlastnímu režimu přístupu.
 - **Sledování osob a věcí (§ 158d)** je utajované získávání poznatků. Pro pořizování záznamů se zásadně vyžaduje písemné povolení státního zástupce. Zásahy například do nedotknutelnosti obydlí nebo obsahu soukromě uchovávaných záznamů vyžadují předchozí povolení soudce.
 
@@ -344,7 +411,9 @@ Nařízení o elektronických důkazech (*e-Evidence*, EU 2023/1543) se obecně 
 | Evropský uchovávací příkaz (EPOC-PR) | Bezodkladně zajistit určená data proti smazání, aby bylo možné vyžádat jejich vydání. | Zpravidla 60 dnů, možné prodloužení o 30 dnů. Při potvrzení navazující žádosti uchování pokračuje do vyřízení. |
 | Evropský vydávací příkaz (EPOC) | Zajistit a předat vymezené údaje. | Standardně do 10 dnů, v naléhavé situaci do 8 hodin od přijetí osvědčení. |
 
-Rozlišují se údaje o účastníkovi, údaje potřebné výhradně k identifikaci uživatele, další provozní údaje a obsah. Pro poslední dvě skupiny platí přísnější podmínky, zejména soudní kontrola a omezení podle závažnosti či druhu činu. V určených případech se vyrozumívá i vykonávající stát, který může uplatnit důvody odmítnutí. Naléhavost může vyplývat z bezprostředního ohrožení života. Za nesplnění povinností mají být dostupné sankce až do 2 % celosvětového ročního obratu poskytovatele.
+**Která data?** Rozliš údaje o účastníkovi, data výhradně k identifikaci uživatele, další provozní údaje a obsah. U posledních dvou skupin jsou přísnější podmínky vydání, zejména soudní kontrola a omezení podle závažnosti či druhu činu.
+
+**Kontrola a lhůty.** Ve stanovených případech se vyrozumí vykonávající stát, který může uplatnit důvody odmítnutí. Osmihodinovou lhůtu může odůvodnit například bezprostřední ohrožení života. Za nesplnění povinností mají být dostupné sankce až do 2 % celosvětového ročního obratu poskytovatele.
 
 ### Kdo řeší kterou část případu
 
@@ -362,14 +431,18 @@ Rozlišují se údaje o účastníkovi, údaje potřebné výhradně k identifik
 
 ## 9. Právní úprava kybernetické bezpečnosti v ČR a EU – ZKB a NIS 2
 
-Směrnice NIS 2 (EU 2022/2555) upravuje bezpečnost sítí a informačních systémů (*Network and Information Security*). Číslice 2 označuje druhou generaci směrnice. Ta reaguje na závislost důležitých služeb na společné infrastruktuře a dodavatelích. Výpadek jediného poskytovatele může současně zasáhnout nemocnice, dopravu i veřejnou správu. Rozšiřuje počet odvětví, zpřesňuje řízení rizik a posiluje odpovědnost vedení. V ČR ji provádí zákon č. 264/2025 Sb., o kybernetické bezpečnosti (ZKB), účinný od 1. listopadu 2025.
+**NIS 2** (*Network and Information Security*) je druhá unijní směrnice o bezpečnosti sítí a informačních systémů (EU 2022/2555). Do českého práva ji převádí zákon č. 264/2025 Sb., o kybernetické bezpečnosti (ZKB), účinný od 1. listopadu 2025.
+
+**Proč změna?** Výpadek jednoho dodavatele může současně zasáhnout dopravu, nemocnice i úřady. NIS 2 rozšiřuje okruh odvětví, zpřesňuje řízení rizik a posiluje odpovědnost vedení.
 
 ### Jak se určí regulace
 
 1. Organizace určí, **jaké služby poskytuje**. Příkladem jsou dodávky energie, zdravotní péče, vodárenství, cloud nebo řízené IT služby.
 2. Podle vyhlášky č. 408/2025 Sb. ověří kritéria pro danou službu. Typicky se řeší střední a velké podniky, včetně vazeb na další podniky. U některých služeb rozhoduje zvláštní kritérium bez ohledu na velikost.
-3. Splnění podmínek ohlásí Národnímu úřadu pro kybernetickou a informační bezpečnost (NÚKIB) zpravidla do 60 dnů. Úřad rozhodne o registraci. Poskytovatel následně hlásí kontaktní údaje a stanoví rozsah řízení kybernetické bezpečnosti.
+3. Splnění podmínek ohlásí Národnímu úřadu pro kybernetickou a informační bezpečnost (NÚKIB) zpravidla **do 60 dnů od jejich splnění**. Úřad rozhodne o registraci.
 4. Do rozsahu zahrne aktiva potřebná pro službu a jejich závislosti. Například provoz nemocnice závisí i na správě identit, síti a externím úložišti. Při souběhu režimů u jednoho poskytovatele se uplatní vyšší režim.
+
+Od doručení rozhodnutí o registraci běží dvě další lhůty. **Do 30 dnů** poskytovatel nahlásí kontaktní údaje. **Nejpozději do jednoho roku** začne zavádět a provádět opatření a plnit povinnost hlásit incidenty.
 
 ### Dva režimy povinností
 
@@ -379,18 +452,25 @@ Směrnice NIS 2 (EU 2022/2555) upravuje bezpečnost sítí a informačních syst
 | Opatření | Podrobná organizační a technická pravidla podle vyhlášky č. 409/2025 Sb. | Přiměřený soubor opatření podle vyhlášky č. 410/2025 Sb. |
 | Povinné hlášení | NÚKIB. U incidentu ve stanoveném rozsahu s původem v kyberprostoru nelze ve lhůtě vyloučit úmyslné zavinění. | Národní CERT (Computer Emergency Response Team). K uvedeným podmínkám přistupuje významný dopad na regulovanou službu. |
 
-**ISMS** znamená *Information Security Management System*. Organizace v něm propojuje řízení rizik, odpovědnosti a kontrolu účinnosti opatření.
+**ISMS** (*Information Security Management System*) propojuje lidi, pravidla a technická opatření. Vedení určí odpovědnosti a zajistí prostředky. Vlastníci aktiv posoudí hrozby, zranitelnosti, pravděpodobnost a dopad. Organizace ověří účinnost opatření a napraví nedostatky.
 
-**ISMS v praxi.** Vedení určí odpovědnosti, schválí pravidla a zajistí prostředky. Vlastníci aktiv hodnotí hrozby, zranitelnosti, pravděpodobnost a dopad. Organizace zavede opatření, ověří jejich účinnost a napraví nedostatky. Norma ISO/IEC 27001 nabízí rámec pro tento cyklus. Vydaly ji Mezinárodní organizace pro normalizaci (ISO, *International Organization for Standardization*) a Mezinárodní elektrotechnická komise (IEC, *International Electrotechnical Commission*). Splnění zákonných povinností se posuzuje podle konkrétních požadavků ZKB.
+Rámec pro tento cyklus nabízí **ISO/IEC 27001**. Normu vydaly Mezinárodní organizace pro normalizaci (ISO, *International Organization for Standardization*) a Mezinárodní elektrotechnická komise (IEC, *International Electrotechnical Commission*). Zákonné povinnosti určuje ZKB.
 
 - **Organizační opatření** zahrnují řízení změn, školení, postup při odchodu pracovníka, smluvní kontrolu dodavatelů, plán kontinuity a nácvik obnovy.
 - **Technická opatření** zahrnují omezení oprávnění, vícefaktorové ověřování, oddělení částí sítě, šifrování, záznam událostí a zálohování. Obnovitelnost se ověří skutečným obnovením služby při cvičení.
 
-U běžného dodavatele se posuzuje rozsah přístupů, závislost služby, oznamování incidentů a možnost náhrady. **Prověřování strategických dodavatelských rizik** se týká užší skupiny poskytovatelů strategicky významných služeb. NÚKIB spolupracuje s dalšími orgány státu. Při závažném ohrožení a po příslušném usnesení vlády může opatřením obecné povahy využití určitého plnění podmínit nebo zakázat.
+U běžného dodavatele se posuzuje rozsah přístupů, závislost služby, oznamování incidentů a možnost náhrady.
+
+**Prověřování strategických dodavatelských rizik** se týká užší skupiny poskytovatelů strategicky významných služeb. NÚKIB spolupracuje s dalšími orgány státu. Při závažném ohrožení a po příslušném usnesení vlády může opatřením obecné povahy využití určitého plnění podmínit nebo zakázat.
+
+---
 
 ### Událost, incident a hlášení
 
-**Událost** může bezpečnost narušit, například zablokovaný pokus o neoprávněné přihlášení. **Incident** už bezpečnost narušil, například došlo k neoprávněnému čtení dat. Služba přitom může dál fungovat. Významný dopad se posuzuje i podle hrozícího závažného narušení provozu, finanční ztráty nebo značné újmy jiným osobám.
+- **Hrozba** je možná příčina újmy, třeba ransomware. **Útok** je konkrétní jednání útočníka.
+- **Událost** může narušit bezpečnost. Příkladem je zablokovaný pokus o přihlášení.
+- **Incident** už bezpečnost narušil. Stačí i neoprávněné čtení dat při plně funkční službě.
+- **Významný dopad** zahrnuje i hrozící závažné narušení provozu, finanční ztrátu nebo značnou újmu jiným osobám.
 
 | Krok přes Portál NÚKIB | Od kdy běží lhůta | Obsah |
 |---|---|---|
@@ -398,9 +478,23 @@ U běžného dodavatele se posuzuje rozsah přístupů, závislost služby, ozna
 | Navazující oznámení do 72 hodin u významného dopadu na službu či kyberprostor státu | Také od zjištění incidentu | První posouzení závažnosti, dopad a dostupné indikátory kompromitace. |
 | Závěrečná zpráva do 30 dnů | Od předložení navazujícího oznámení | Příčina, průběh, dopady a náprava. Trvá-li incident, podává se zpráva o stavu a po vyřešení do 30 dnů závěrečná zpráva. |
 
-**Protiopatření.** Výstraha informuje zejména veřejnost. Varování upozorňuje na konkrétní hrozbu nebo zranitelnost, kterou vyšší režim zohledňuje v analýze rizik. Reaktivní protiopatření může závazně uložit konkrétní kroky v obou režimech.
+### Jak může NÚKIB zasáhnout?
 
-**Stav kybernetického nebezpečí (§ 37)** může NÚKIB vyhlásit při značném ohrožení či narušení bezpečnosti informací s možnými závažnými následky pro regulované služby, bezpečnost státu, život, zdraví, majetek nebo prostředí. Vyhlašuje jej s odůvodněním na nezbytnou dobu, nejvýše na 30 dnů při vyhlášení. Může například nařídit pohotovost, omezit používání ohrožených technických aktiv nebo uložit opatření i osobám mimo běžný okruh regulace.
+- **Výstraha** informuje hlavně veřejnost.
+- **Varování** upozorňuje na hrozbu nebo zranitelnost. Vyšší režim je zohledňuje v analýze rizik.
+- **Reaktivní protiopatření** závazně ukládá konkrétní kroky. Lze je uložit v obou režimech.
+
+**Stav kybernetického nebezpečí (§ 37)** může NÚKIB vyhlásit při značném ohrožení či narušení bezpečnosti informací s možnými následky pro regulované služby, bezpečnost státu, vnitřní pořádek, život, zdraví, majetek nebo prostředí.
+
+Vyhlášení musí zdůvodnit. Trvá jen nezbytně dlouho, nejvýše **30 dnů**, při trvání důvodů jej může NÚKIB prodloužit celkem na **60 dnů od vyhlášení**. Úřad může nařídit pohotovost, omezit používání ohrožených zařízení nebo uložit opatření i mimo běžný okruh regulace.
+
+### Otázky ze semináře
+
+**Kdo odpovídá za systém?** Ve starší terminologii správce určuje účel a podmínky fungování, provozovatel zajišťuje technický provoz. U nového ZKB začni poskytovatelem regulované služby. Za své povinnosti odpovídá i při využití externího dodavatele.
+
+**Jak se určí subjekt kritické infrastruktury?** Podle zákona č. 266/2025 Sb. se posuzuje poskytování základní služby, zákonná kritéria a závažnost jejího možného narušení. O zařazení na seznam rozhoduje Ministerstvo vnitra na podnět příslušného orgánu. Registrace podle ZKB je samostatný postup.
+
+**Může vládní tým požádat o odpojení organizace?** Nejprve ověří incident, oprávnění, dopad odpojení a dostupné mírnější kroky. Přes ověřené kontakty koordinuje řešení. Závazný příkaz vyžaduje konkrétní zákonnou pravomoc. U nemocnice může úplné odpojení samo ohrozit péči.
 
 ---
 
@@ -410,7 +504,9 @@ U běžného dodavatele se posuzuje rozsah přístupů, závislost služby, ozna
 
 ### DORA – digitální provozní odolnost finančního sektoru
 
-**DORA** (*Digital Operational Resilience Act*) je nařízení o digitální provozní odolnosti finančního sektoru. Nařízení (EU) 2022/2554 se používá od 17. ledna 2025. Týká se například bank, platebních institucí, pojišťoven a investičních podniků. Cílem je udržet nebo včas obnovit finanční služby při selhání informačních a komunikačních technologií (ICT, *Information and Communication Technology*). Pro pokryté finanční subjekty je v překrývajících se otázkách řízení rizik a hlášení incidentů zvláštní úpravou vůči směrnici NIS 2 o bezpečnosti sítí a informačních systémů (*Network and Information Security*).
+**DORA** (*Digital Operational Resilience Act*, EU 2022/2554) se používá od 17. ledna 2025. Banky, platební instituce, pojišťovny a další finanční subjekty mají udržet nebo včas obnovit služby při selhání informačních a komunikačních technologií (ICT, *Information and Communication Technology*).
+
+Pro dotčené subjekty má DORA v překrývajících se otázkách řízení rizik a hlášení incidentů přednost před směrnicí NIS 2 o bezpečnosti sítí a informačních systémů (*Network and Information Security*).
 
 | Pilíř | Co musí instituce umět vysvětlit na příkladu plateb |
 |---|---|
@@ -420,28 +516,61 @@ U běžného dodavatele se posuzuje rozsah přístupů, závislost služby, ozna
 | Rizika třetích stran | Kdo zajišťuje cloud a jeho subdodávky, jaké má banka kontrolní oprávnění a jak může odejít? |
 | Sdílení informací | Jak mohou instituce dobrovolně sdílet poznatky o hrozbách při zachování důvěrnosti a ochrany údajů? |
 
-**Příklad závislosti na cloudu.** Banka vede registr smluvních ujednání o ICT službách. Před uzavřením smlouvy posoudí kritičnost funkce, schopnosti dodavatele a koncentraci rizika. Dva smluvní partneři mohou ve skutečnosti záviset na témže datovém centru. Smlouva má pokrýt úroveň služby, umístění a vrácení dat, incidenty, audit, součinnost a ukončení. Otestovaný plán odchodu určí, kam se data přesunou, jak se ověří úplnost a jak banka zachová platby během migrace. Evropský dohled nad určenými kritickými poskytovateli ICT doplňuje vlastní odpovědnost finančního subjektu.
+**Příklad banky v cloudu**
+
+1. **Před podpisem** banka vyhodnotí kritičnost služby, dodavatele a koncentraci rizika. Dva poskytovatelé mohou používat stejné datové centrum.
+2. **Ve smlouvě** ošetří úroveň služby, umístění a vrácení dat, incidenty, audit, součinnost a ukončení. Smlouvy o ICT službách eviduje v registru.
+3. **Při nácviku odchodu** ověří přenos a úplnost dat i zachování plateb během migrace. Banka odpovídá za vlastní rizika i při evropském dohledu nad kritickým dodavatelem.
 
 ### CRA – akt o kybernetické odolnosti
 
-**CRA** (*Cyber Resilience Act*) je akt o kybernetické odolnosti. Nařízení (EU) 2024/2847 řeší bezpečnost **produktů s digitálními prvky** dodávaných na trh EU, u nichž se předpokládá přímé nebo nepřímé připojení k zařízení či síti. Zahrnuje hardware, software i nezbytné vzdálené zpracování zajišťované v odpovědnosti výrobce. Příkladem je chytrá kamera závislá na službě výrobce. Samostatná cloudová služba automaticky do této definice nespadá.
+**CRA** (*Cyber Resilience Act*, EU 2024/2847) upravuje bezpečnost produktů s digitálními prvky na trhu EU. Může jít o hardware, software nebo samostatně dodanou komponentu s přímým či nepřímým datovým připojením k zařízení nebo síti.
 
-Výjimky zahrnují například zdravotnické prostředky upravené zvláštními předpisy a svobodný otevřený software vyvíjený či dodávaný mimo obchodní činnost. U otevřeného kódu rozhoduje i způsob jeho uvádění na trh. Výrobce komerčního výrobku musí řešit bezpečnost začleněných knihoven.
+U chytré kamery může být součástí produktu také vzdálené zpracování zajišťované výrobcem, bez kterého by kamera neplnila některou funkci. Samostatnou cloudovou službu posuzuj zvlášť.
 
-- **Výrobce** hodnotí rizika, navrhuje bezpečné výchozí nastavení, minimalizuje přístupová oprávnění, eviduje komponenty, řeší zranitelnosti a poskytuje bezpečnostní aktualizace. Stanoví dobu podpory podle očekávaného používání, zpravidla alespoň pět let, u kratší očekávané životnosti po tuto dobu.
+**Výjimky** zahrnují zdravotnické prostředky, vybrané výrobky pro motorová vozidla a certifikované produkty civilního letectví pod zvláštní úpravou. Další výjimky se týkají výhradně obranných a národněbezpečnostních účelů, práce s utajovanými informacemi a otevřeného softwaru mimo obchodní činnost.
+
+- **Výrobce** řídí rizika od návrhu po konec podpory. Odpovídá i za bezpečnost začleněných knihoven.
 - **Dovozce** při uvedení výrobku ze třetí země na trh EU ověřuje posouzení shody, dokumentaci, označení a identifikaci výrobce.
-- **Distributor** před dodáním kontroluje zejména označení a průvodní informace. Při důvodném podezření na nesoulad musí řešit nápravu. Kdo produkt prodává pod vlastním jménem nebo jej podstatně upraví, může převzít povinnosti výrobce.
+- **Distributor** kontroluje označení a průvodní informace. Při podezření na nesoulad řeší nápravu.
+
+**Kdy se role změní?** Dovozce či distributor přebírá povinnosti výrobce, pokud výrobek uvede na trh pod vlastním jménem či značkou nebo jej podstatně změní. Rozhoduje změna určeného účelu nebo dopad na splnění bezpečnostních požadavků.
+
+---
+
+### Jak výrobce prokáže shodu?
 
 | Kategorie podle hlavní funkce | Příklad | Posouzení shody |
 |---|---|---|
-| Běžný produkt | Běžný kancelářský program mimo zvláštní kategorie | Výrobce zpravidla může provést interní kontrolu. |
-| Důležitý, třída I | Správce hesel | Interní postup při plném použití příslušných uznaných technických pravidel, jinak externí posouzení příslušných požadavků. |
+| Běžný produkt | Kancelářský program | Modul A. Výrobce sám provede a doloží interní kontrolu. |
+| Důležitý, třída I | Správce hesel | Interní postup při plném použití příslušných harmonizovaných norem či rovnocenných uznaných postupů. Jinak externí posouzení dotčených požadavků. |
 | Důležitý, třída II | Firewall | Nezávislé posouzení oznámeným subjektem nebo použitelná certifikační cesta. |
 | Kritický | Čipové karty včetně bezpečnostních prvků | Může být vyžadována evropská certifikace. Jinak se uplatní přísné postupy obdobné třídě II. |
 
-Oznámený subjekt je oprávněná nezávislá organizace posuzující shodu. Výrobce po doložení shody vypracuje EU prohlášení o shodě a připojí označení **CE** (z francouzského *Conformité Européenne*, evropská shoda). Označením přebírá odpovědnost za splnění požadavků. Zranitelnosti musí řešit i po prodeji.
+**Oznámený subjekt** (*Notified Body*) je nezávislá oprávněná organizace. Může přezkoušet typ výrobku, s nímž pak výrobce zajistí shodu výroby (moduly B a C), nebo posoudit celý systém kvality (modul H).
 
-Hlavní pravidla se použijí od **11. prosince 2027**, hlášení podle čl. 14 od **11. září 2026**. U aktivně zneužívané zranitelnosti nebo závažného incidentu s dopadem na bezpečnost produktu výrobce přes jednotnou platformu informuje příslušný tým pro řešení bezpečnostních incidentů (CSIRT, *Computer Security Incident Response Team*) a Agenturu Evropské unie pro kybernetickou bezpečnost (ENISA). Včasné varování podává do 24 hodin a další oznámení do 72 hodin od zjištění. Závěrečná zpráva u zranitelnosti následuje do 14 dnů od dostupnosti nápravy či zmírnění, u incidentu do měsíce od oznámení.
+1. **Technická dokumentace** zachytí návrh, rizika, výsledky testů a součásti. Výrobce ji uchová alespoň deset let od uvedení na trh, při delší podpoře po celou dobu podpory.
+2. **EU prohlášení o shodě** vystaví výrobce po úspěšném posouzení. Přebírá tím odpovědnost za splnění požadavků.
+3. **Označení CE** (*Conformité Européenne*, evropská shoda) připojí před uvedením produktu na trh.
+
+### Co musí výrobce zajistit v praxi?
+
+- **Security by Design** znamená bezpečnost už při návrhu. Výrobce například omezí oprávnění a pravidelně testuje, zda se k datům dostane jen oprávněná osoba.
+- **Security by Default** znamená bezpečné výchozí nastavení. Kamera má po prvním zapnutí nepotřebný vzdálený přístup vypnutý. Produkt má přijít na trh bez známých zneužitelných zranitelností.
+- **SBOM** (*Software Bill of Materials*, softwarový kusovník) je strojově čitelný seznam komponent a jejich hlavních závislostí. Po odhalení chyby v knihovně z něj výrobce zjistí, které verze produktů musí opravit.
+- **Podpora** odpovídá předpokládané době používání. Trvá alespoň pět let, u kratší očekávané životnosti po tuto kratší dobu. Při nákupu má být znám měsíc a rok konce podpory.
+- **Bezpečnostní opravy** se šíří bezpečně, bezodkladně a zpravidla zdarma. Pokud je to technicky možné, poskytují se odděleně od nových funkcí.
+
+### Co a kdy se hlásí podle CRA?
+
+Hlavní pravidla se použijí od **11. prosince 2027**, hlášení podle čl. 14 od **11. září 2026**. Běžnou zranitelnost výrobce řeší a opravuje. Povinné hlášení spouští spolehlivý důkaz o aktivním zneužívání nebo závažný incident s dopadem na bezpečnost produktu.
+
+Výrobce přes jednotnou platformu informuje příslušný tým pro řešení bezpečnostních incidentů (CSIRT, *Computer Security Incident Response Team*) a Agenturu Evropské unie pro kybernetickou bezpečnost (ENISA).
+
+| Co se stalo | Od zjištění | Závěrečná zpráva |
+|--------|-------|-----------|
+| Aktivně zneužívaná zranitelnost | Varování do 24 h, oznámení do 72 h. | Do 14 dnů od dostupnosti opravy nebo zmírňujícího opatření. |
+| Závažný incident | Varování do 24 h, oznámení do 72 h. | Do jednoho měsíce od oznámení incidentu. |
 
 **Srovnání.** Při výpadku banky kvůli vadnému firewallu se DORA ptá, jak banka zajistila provoz a zvládla závislost na dodavateli. CRA sleduje, jak výrobce firewall navrhl, posoudil a opravil.
 
@@ -455,9 +584,13 @@ Hlavní pravidla se použijí od **11. prosince 2027**, hlášení podle čl. 14
 
 ### Co a koho GDPR chrání
 
-Nařízení (EU) 2016/679 chrání fyzické osoby při zpracování osobních údajů. Osobní údaj je informace vztahující se k identifikovanému nebo identifikovatelnému člověku. Může jít o jméno, polohu, identifikátor účtu i kombinaci nepřímých údajů. Záleží na reálných možnostech identifikace. **Pseudonymizovaná** data lze při použití dalších informací přiřadit člověku. Skutečně **anonymizovaná** data už rozumně dostupnými prostředky přiřadit nelze.
+Nařízení (EU) 2016/679 chrání fyzické osoby při zpracování osobních údajů. Osobní údaj je informace vztahující se k identifikovanému nebo identifikovatelnému člověku. Může jít o jméno, polohu, identifikátor účtu i kombinaci nepřímých údajů. Záleží na reálných možnostech identifikace.
 
-Zpracování zahrnuje sběr, ukládání, prohlížení, třídění, předávání i výmaz. GDPR dopadá na automatizované zpracování i na ručně vedené údaje zařazené nebo určené do evidence. Výjimkou je čistě osobní či domácí činnost. Územně pokrývá zpracování v souvislosti s činností provozovny v EU a také například mimoevropské služby cíleně nabízející zboží či služby lidem v EU nebo sledující jejich chování v EU.
+**Pseudonymizovaná** data lze při použití dalších informací přiřadit člověku. Skutečně **anonymizovaná** data už rozumně dostupnými prostředky přiřadit nelze.
+
+**Co je zpracování?** Sběr, uložení, prohlížení, třídění, předávání i výmaz. GDPR pokrývá automatizované zpracování a ručně vedené údaje zařazené nebo určené do evidence. Výjimkou je čistě osobní či domácí činnost.
+
+**Kdy dopadá i mimo EU?** U provozovny v EU rozhoduje souvislost zpracování s její činností. I firma bez provozovny v EU podléhá GDPR, pokud cíleně nabízí zboží či služby lidem v EU nebo sleduje jejich chování v EU.
 
 | Role | Příklad z e-shopu |
 |---|---|
@@ -483,22 +616,35 @@ Správce musí jednat zákonně, korektně a transparentně. Předem určí úč
 
 Každý účel se posuzuje zvlášť. U **zvláštních kategorií** podle čl. 9, například zdravotních údajů, politických názorů nebo biometrie pro jedinečnou identifikaci, se vedle obecného titulu vyžaduje výjimka ze zákazu zpracování. Údaje o odsouzeních a trestných činech mají vlastní režim čl. 10.
 
+**Případ ze semináře.** Úřad eviduje trestné body řidičů kvůli bezpečnosti provozu. Smí je dát komukoli? V posuzovaném případě body spadaly pod čl. 10. Plošné zveřejnění bez prokázání zvláštního zájmu ani předání firmám k dalšímu užití neobstálo. Vedení evidence a její zveřejnění mají různé účely.
+
 ### Práva lidí a jejich meze
 
 - **Informace a přístup** umožňují zjistit, zda se údaje zpracovávají, pro jaké účely, komu jsou předávány a jak dlouho se uchovávají. Člověk může získat kopii údajů.
 - **Oprava** řeší nepřesné a neúplné údaje. **Omezení** dočasně omezí použití například během ověřování správnosti.
-- **Výmaz** se uplatní například po odpadnutí účelu. Výjimkou může být zákonná archivace, svoboda projevu nebo ochrana právních nároků.
+- **Výmaz (právo být zapomenut)** lze žádat například po odpadnutí účelu. Výjimkou může být zákonná archivace, svoboda projevu nebo ochrana právních nároků.
 - **Přenositelnost** se týká poskytnutých údajů zpracovávaných automatizovaně na základě souhlasu či smlouvy. Uživatel je získá ve strukturovaném strojově čitelném formátu.
 - **Námitka** proti zpracování ve veřejném či oprávněném zájmu vychází z konkrétní situace člověka. Správce musí pro pokračování doložit převažující závažné důvody nebo potřebu ochrany právních nároků. U přímého marketingu musí po námitce skončit i související profilování.
 - **Profilování** je automatizované hodnocení osobních aspektů. Čl. 22 zvlášť chrání před výlučně automatizovanými rozhodnutími s právním či obdobně významným účinkem. Výjimky jsou omezené a vyžadují ochranné záruky, například možnost lidského zásahu a napadení rozhodnutí.
 
 ### Bezpečnost a incidenty
 
-Ochrana má být součástí návrhu i výchozího nastavení. Přístup podle rolí, šifrování, testy obnovy, školení a pravidelné kontroly se volí podle rizika pro lidi. U pravděpodobně vysokého rizika se předem provádí posouzení vlivu na ochranu osobních údajů (DPIA, *Data Protection Impact Assessment*).
+Ochranu údajů je třeba zohlednit už při návrhu i ve výchozím nastavení. Přístup podle rolí, šifrování, testy obnovy, školení a pravidelné kontroly se volí podle rizika pro lidi. U pravděpodobně vysokého rizika se předem provádí posouzení vlivu na ochranu osobních údajů (DPIA, *Data Protection Impact Assessment*).
 
-Porušení zabezpečení může znamenat ztrátu dostupnosti, změnu, zničení i neoprávněné zpřístupnění. Zpracovatel informuje správce bez zbytečného odkladu. Správce všechna porušení dokumentuje. Pokud riziko pro práva a svobody lidí není nepravděpodobné, ohlašuje věc dozorovému úřadu, v ČR zpravidla **ÚOOÚ**, bez zbytečného odkladu a pokud možno do **72 hodin od zjištění**. Při pravděpodobném vysokém riziku informuje bez zbytečného odkladu i dotčené osoby, pokud neplatí výjimka.
+Při ztrátě, změně, zničení nebo neoprávněném zpřístupnění údajů postupuj podle rizika pro dotčené lidi.
+
+| Kdo jedná | Co udělá | Kdy |
+|------|------------|----------|
+| Zpracovatel | Oznámí porušení správci. | Bez zbytečného odkladu po zjištění. |
+| Správce | Zdokumentuje okolnosti, následky i nápravu. | Při každém porušení. |
+| Správce vůči ÚOOÚ | Ohlásí porušení, ledaže je riziko pro práva a svobody lidí nepravděpodobné. | Bez zbytečného odkladu, pokud možno do **72 hodin od zjištění**. Zpoždění zdůvodní. |
+| Správce vůči lidem | Při pravděpodobném vysokém riziku vysvětlí dopad a možnosti ochrany, pokud neplatí výjimka. | Bez zbytečného odkladu. |
 
 **Příklad.** Krádež zašifrovaného notebooku s bezpečně uloženým klíčem a dostupnou zálohou může představovat malé riziko. U stejného zařízení s volně čitelnými lékařskými zprávami je pravděpodobnost závažné újmy vyšší. V obou případech správce uchová záznam o posouzení.
+
+**Je napadená firma automaticky bez odpovědnosti?** Úřady posuzují i její vlastní povinnosti. ÚOOÚ se ptá na ochranu lidí, zabezpečení údajů a reakci na únik. Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) zkoumá povinnosti u regulované služby. Samotný úspěch útoku porušení povinnosti nedokazuje.
+
+Firma může doložit hodnocení rizik, nastavení přístupů, testy obnovy a časovou osu hlášení. ÚOOÚ může nařídit nápravu, omezit zpracování nebo za zákonných podmínek uložit pokutu.
 
 ---
 
@@ -521,7 +667,9 @@ Autorem je fyzická osoba. Autorské právo vzniká automaticky vyjádřením d�
 
 **Osobnostní práva** zahrnují rozhodnutí o zveřejnění, přihlášení se k autorství a nedotknutelnost díla. Jsou nepřevoditelná a zanikají smrtí. I poté je zakázáno přisvojovat si autorství a dílo se nesmí užívat způsobem snižujícím jeho hodnotu.
 
-**Majetková práva** zahrnují rozmnožování, rozšiřování a sdělování veřejnosti. V českém právu jsou za života autora také nepřevoditelná, lze však udělit licenci a zákon může svěřit výkon práv jiné osobě. Dědí se a zpravidla trvají po dobu života a 70 let po smrti autora, počítáno od začátku následujícího roku. Vlastnictví disku či přístup k repozitáři samo neurčuje oprávnění k dalšímu šíření.
+**Majetková práva** zahrnují rozmnožování, rozšiřování a sdělování veřejnosti. Za života autora jsou v ČR nepřevoditelná. Autor může udělit licenci a zákon může svěřit výkon práv jiné osobě. Vlastnictví disku či přístup do repozitáře samo o sobě nedává právo dílo šířit.
+
+Majetková práva se dědí. Obvykle trvají po dobu života autora a **70 let po jeho smrti**. Lhůta běží od začátku následujícího roku. Pokud jediný autor zemřel roku 2000, ochrana zpravidla končí 31. prosince 2070.
 
 ### Kdo vykonává práva v IT?
 
@@ -543,7 +691,19 @@ Autorem je fyzická osoba. Autorské právo vzniká automaticky vyjádřením d�
 - **Software** má zvláštní pravidla. Obecná volná rozmnoženina pro osobní potřebu se na program nevztahuje. Oprávněný uživatel může za zákonných podmínek například vytvořit nezbytnou záložní kopii nebo zkoumat fungování programu při oprávněném užití.
 - **Open source** je užití podle licence. Při distribuci mohou vzniknout povinnosti zachovat označení autorů, přiložit licenci nebo poskytnout zdrojový kód.
 
-Autor se může domáhat určení autorství, zákazu zásahu, odstranění následků, náhrady škody a zadostiučinění. **Dvojnásobek obvyklé licenční odměny** určuje výši bezdůvodného obohacení při neoprávněném nakládání. Při obvyklé odměně 8 000 Kč jde o 16 000 Kč. Trestný čin podle **§ 270 trestního zákoníku (TZ)** vyžaduje úmyslný neoprávněný zásah nikoli nepatrný do chráněných práv. Závažnost závisí i na rozsahu, délce a způsobu šíření.
+**Civilní nároky.** Autor může žádat určení autorství, zákaz zásahu, odstranění následků, náhradu škody a zadostiučinění. Bezdůvodné obohacení při neoprávněném nakládání činí **dvojnásobek obvyklé licenční odměny**. Při obvyklé odměně 8 000 Kč jde o 16 000 Kč.
+
+**Trestní odpovědnost.** § 270 trestního zákoníku (TZ) vyžaduje úmyslný neoprávněný zásah nikoli nepatrný. Závažnost závisí i na rozsahu, délce a způsobu šíření.
+
+### Dva spory ze seminářů
+
+**Musí firma koupit licenci za 300 000 Kč?** Dodavatel zaslal protokol s adresou síťového rozhraní (MAC, *Media Access Control*) a obdobím údajného používání programu. Samotný protokol neurčuje uživatele ani výši nároku.
+
+1. Ověř původ záznamu, zařízení, instalaci, skutečné užití a dostupné licence.
+2. Zjisti, kdo program instaloval nebo spouštěl a zda jednal při plnění pracovních úkolů. Podle toho posuď odpovědnost zaměstnance a firmy.
+3. Požadovaná kupní cena sama neurčuje obvyklou odměnu za daný rozsah užití. Pro trestní postih musí být navíc prokázán úmysl a intenzita zásahu.
+
+**Komu patří kód vytvořený s AI?** Umělá inteligence (AI, *Artificial Intelligence*) nemůže být autorem. Zkoumej, které konkrétní části vyjadřují vlastní tvůrčí volby člověka. Samotné zadání obecného pokynu ještě neprokazuje autorství výsledku. U tvůrčích úprav zaměstnance ověř režim zaměstnaneckého díla a u převzatých částí licence.
 
 ---
 
@@ -551,9 +711,11 @@ Autor se může domáhat určení autorství, zákazu zásahu, odstranění nás
 
 ## 13. Odpovědnost poskytovatelů služeb, DSA a antispam
 
-Služba informační společnosti se typicky poskytuje na dálku, elektronicky, na individuální žádost a zpravidla za úplatu. Odměna může pocházet i z reklamy. Nařízení o digitálních službách (DSA, *Digital Services Act*, EU 2022/2065) upravuje zprostředkovatele nabízející služby příjemcům v EU. V ČR má zákon č. 480/2004 Sb. význam zejména pro elektronická obchodní sdělení.
+Služba informační společnosti se typicky poskytuje na dálku, elektronicky, na individuální žádost a zpravidla za úplatu. Odměna může pocházet i z reklamy.
 
-### Bezpečný přístav podle funkce služby
+Nařízení o digitálních službách (DSA, *Digital Services Act*, EU 2022/2065) upravuje zprostředkovatele nabízející služby příjemcům v EU. V ČR má zákon č. 480/2004 Sb. význam zejména pro elektronická obchodní sdělení.
+
+### Bezpečný přístav (Safe Harbor) podle funkce služby
 
 Bezpečný přístav je podmíněné vyloučení odpovědnosti za informace třetí osoby. U jedné firmy se každá funkce posuzuje samostatně. Vypadnutí z výjimky ještě samo neprokazuje odpovědnost za konkrétní delikt.
 
@@ -571,13 +733,18 @@ Bezpečný přístav je podmíněné vyloučení odpovědnosti za informace tře
 1. Hosting má umožnit srozumitelné elektronické oznámení nezákonného obsahu. Užitečné oznámení identifikuje konkrétní položku, její umístění a důvody protiprávnosti.
 2. Dostatečně přesné oznámení může založit vědomost o protiprávnosti, pokud ji pečlivý poskytovatel může rozpoznat bez podrobné právní analýzy. Rozhodnutí musí být včasné a objektivní.
 3. Dotčený uživatel zpravidla dostane odůvodnění omezení včetně použitého pravidla a možností obrany. U platforem podléhajících příslušným povinnostem lze využít interní stížnost, certifikované mimosoudní řešení nebo soud.
-4. **VLOP** (*Very Large Online Platform*) je velmi velká online platforma. **VLOSE** (*Very Large Online Search Engine*) je velmi velký internetový vyhledávač. Výchozí hranicí je průměrně alespoň 45 milionů aktivních příjemců měsíčně v EU a následuje určení Komisí. Zvláštní povinnosti zahrnují posuzování systémových rizik, jejich zmírňování, nezávislé audity a přístup k datům za stanovených podmínek.
+
+**Velmi velké služby.** VLOP (*Very Large Online Platform*) je velmi velká online platforma. VLOSE (*Very Large Online Search Engine*) je velmi velký internetový vyhledávač. Výchozí hranicí je průměrně alespoň **45 milionů aktivních příjemců měsíčně v EU**. Službu následně určuje Evropská komise.
+
+Zvláštní povinnosti zahrnují posuzování a zmírňování systémových rizik, nezávislé audity a zpřístupnění dat za stanovených podmínek.
 
 Systémové riziko vzniká například tehdy, když doporučování opakovaně zvýhodňuje nebezpečný obsah pro děti. Vedle posouzení jednotlivých příspěvků se zkoumá nastavení doporučování, reklamy, ochrany nezletilých a dopad na základní práva či volby.
 
 ### Reklama, manipulativní rozhraní a spam
 
-DSA zakazuje platformám klamavá rozhraní (*dark patterns*), která podstatně narušují svobodné a informované rozhodování. Příkladem je záměrně komplikované zrušení služby ve srovnání se snadnou registrací. Zkoumá se i použitelnost pravidel obecného nařízení o ochraně osobních údajů (GDPR, *General Data Protection Regulation*) a nekalých obchodních praktik. U reklamy musí být patrné, že jde o reklamu, v čí prospěch se zobrazuje, kdo ji platí a podle čeho byla vybrána. Zakázáno je cílení založené na profilování pomocí zvláštních kategorií údajů a profilovaná reklama nezletilým, o jejichž věku má platforma přiměřenou jistotu.
+**Klamavé rozhraní** (*dark pattern*) podstatně narušuje svobodné a informované rozhodování. Příkladem je záměrně komplikované zrušení snadno sjednané služby. Nejprve ověř, zda praktiku už upravuje obecné nařízení o ochraně osobních údajů (GDPR, *General Data Protection Regulation*) nebo pravidla nekalých obchodních praktik.
+
+**Reklama na platformě** musí být rozpoznatelná. Uživatel má zjistit, v čí prospěch se zobrazuje, kdo ji platí a podle čeho byla vybrána. Zakázáno je profilování pro reklamu s využitím zvláštních kategorií údajů i profilovaná reklama lidem, o jejichž nezletilosti má platforma přiměřenou jistotu.
 
 **§ 7 zákona č. 480/2004 Sb.** se vztahuje i na nepřímou podporu značky nebo návštěvnosti webu.
 
@@ -585,7 +752,11 @@ DSA zakazuje platformám klamavá rozhraní (*dark patterns*), která podstatně
 - **Zákaznická výjimka (opt-out)** umožňuje využít kontakt získaný při prodeji k nabídce vlastních obdobných výrobků či služeb. Zákazník musí mít možnost jednoduše a zdarma odmítnout využití už při získání kontaktu i v každé další zprávě.
 - Zpráva musí být jasně rozpoznatelná jako obchodní sdělení, nesmí skrývat totožnost odesílatele a musí nabízet funkční možnost odmítnutí. Právní titul ke zpracování adresy podle GDPR a oprávnění zaslat reklamu se posuzují odděleně.
 
-**Příklad.** Knihkupectví může při splnění zákaznické výjimky nabídnout kupujícímu další knihy. Nabídku pojištění obchodního partnera tato výjimka nepokryje. Dohled nad spamem a ochranou osobních údajů vykonává Úřad pro ochranu osobních údajů (ÚOOÚ). Českým koordinátorem digitálních služeb je Český telekomunikační úřad (ČTÚ). Evropská komise má zvláštní dohledové pravomoci vůči VLOP a VLOSE.
+**Příklad.** Knihkupectví může při splnění zákaznické výjimky nabídnout kupujícímu další knihy. Nabídku pojištění obchodního partnera tato výjimka nepokryje.
+
+Dohled nad spamem a ochranou osobních údajů vykonává Úřad pro ochranu osobních údajů (ÚOOÚ). Českým koordinátorem digitálních služeb je Český telekomunikační úřad (ČTÚ). Evropská komise má zvláštní dohledové pravomoci vůči VLOP a VLOSE.
+
+**Příklad s tržištěm.** Zákazník nahlásí protiprávní nabídku. Porovnej obecné tvrzení o podvodech s oznámením, které uvádí přesnou adresu nabídky a dokládá protiprávnost. Ve druhém případě může mít tržiště dostatek informací k rychlému zásahu. U následné reklamní zprávy zákazníkovi zkoumej samostatně souhlas či zákaznickou výjimku.
 
 ---
 
@@ -593,13 +764,17 @@ DSA zakazuje platformám klamavá rozhraní (*dark patterns*), která podstatně
 
 ## 14. Regulace umělé inteligence – EU AI Act
 
-**AI** znamená *Artificial Intelligence*, česky umělá inteligence. **AI Act** je akt o umělé inteligenci. Nařízení (EU) 2024/1689 sjednocuje pravidla pro trh EU, podporuje inovace a chrání zdraví, bezpečnost a základní práva. Dopadá zejména na poskytovatele uvádějící systémy či obecné modely na trh EU, na subjekty zavádějící systémy v EU a za stanovených podmínek i na subjekty mimo EU, pokud se výstup systému používá v EU.
+**AI** znamená *Artificial Intelligence*, česky umělá inteligence. **AI Act** je akt o umělé inteligenci. Nařízení (EU) 2024/1689 sjednocuje pravidla pro trh EU, podporuje inovace a chrání zdraví, bezpečnost a základní práva.
+
+Nařízení dopadá zejména na poskytovatele uvádějící systémy či obecné modely na trh EU, na subjekty zavádějící systémy v EU a za stanovených podmínek i na subjekty mimo EU, pokud se výstup systému používá v EU.
 
 ### Definice a role
 
-**Systém AI** je strojový systém s určitou mírou autonomie, který může po nasazení vykazovat adaptivitu. Ze vstupů odvozuje, jak pro výslovné nebo implicitní cíle vytvářet předpovědi, obsah, doporučení či rozhodnutí ovlivňující fyzické nebo virtuální prostředí. Schopnost učit se i po nasazení je možná, nikoli povinná. Pouhé mechanické provedení člověkem přesně předepsaného výpočtu zpravidla nestačí.
+**Systém AI** je strojový systém s určitou mírou autonomie. Ze vstupů odvozuje, jak pro zadané či implicitní cíle vytvářet předpovědi, obsah, doporučení nebo rozhodnutí ovlivňující fyzické či virtuální prostředí. Po nasazení se může dále přizpůsobovat.
 
-**Poskytovatel** systém vyvíjí nebo nechá vyvinout a uvádí jej na trh či do provozu pod vlastním jménem. **Zavádějící subjekt** jej používá v rámci své pravomoci, například zaměstnavatel. Změnou určeného účelu nebo podstatnou úpravou může uživatel převzít postavení poskytovatele. Organizace mají zajistit odpovídající AI gramotnost pracovníků s ohledem na jejich úkoly.
+**Příklad.** Kalkulačka provádí zadaný výpočet. Náborový model z údajů o uchazečích odvozuje, koho doporučit.
+
+**Poskytovatel** systém vyvíjí či nechá vyvinout a pod svým jménem uvádí na trh nebo do provozu. **Zavádějící subjekt** jej používá, třeba jako zaměstnavatel. Změnou účelu nebo podstatnou úpravou může převzít roli poskytovatele. Oba zajišťují AI gramotnost pracovníků podle jejich úkolů.
 
 ### Pyramida rizik
 
@@ -614,14 +789,16 @@ Pyramida je učební pomůcka. Transparentnost se může překrývat s vysokým 
 
 ### Zakázané praktiky podle čl. 5
 
-- Manipulativní, klamavé či podprahové techniky podstatně narušující rozhodování s následkem nebo pravděpodobností významné újmy.
-- Zneužití zranitelnosti dané věkem, zdravotním postižením či specifickou sociální nebo ekonomickou situací se srovnatelným škodlivým účinkem.
-- Sociální skórování vedoucí ke znevýhodnění v nesouvisejícím kontextu nebo k neodůvodněnému či nepřiměřenému zacházení.
-- Předpověď rizika spáchání trestného činu konkrétní osobou založená výlučně na profilování nebo hodnocení osobnostních rysů. Odlišně se posuzuje podpora lidského hodnocení založeného na ověřitelných skutečnostech přímo souvisejících s trestnou činností.
-- Necílené získávání obličejových snímků z internetu či kamer pro vytváření nebo rozšiřování databází rozpoznávání obličejů.
-- Odvozování emocí na pracovištích a ve vzdělávacích institucích s úzkými výjimkami ze zdravotních nebo bezpečnostních důvodů.
-- Biometrická kategorizace jednotlivců odvozující vybrané citlivé charakteristiky, například politické názory či sexuální orientaci, s úzce vymezenými výjimkami.
-- Biometrická identifikace na dálku v reálném čase na veřejně přístupných místech pro vymáhání práva s omezenými zákonnými výjimkami, například cíleným pátráním po vybraných obětech. Ověření identity držitele telefonu je odlišný úkol.
+- **Manipulace**, klamání či podprahové techniky, které zásadně naruší rozhodování a způsobí nebo pravděpodobně způsobí významnou újmu.
+- **Zneužití zranitelnosti** dané věkem, postižením či sociální nebo ekonomickou situací se srovnatelným dopadem.
+- **Sociální skórování** vedoucí k postihu v nesouvisející oblasti nebo k neodůvodněnému či nepřiměřenému zacházení.
+- **Předpovídání trestné činnosti jednotlivce** čistě podle profilu či povahových rysů. Odliš podporu lidského hodnocení založeného na ověřitelných faktech přímo souvisejících s činem.
+- **Plošný sběr snímků tváří** z internetu či kamer pro tvorbu nebo rozšíření databází rozpoznávání obličejů.
+- **Odvozování emocí** na pracovištích a ve školách s výjimkami ze zdravotních nebo bezpečnostních důvodů.
+- **Biometrická kategorizace** odvozující citlivé charakteristiky, třeba politické názory či sexuální orientaci, s úzkými výjimkami.
+- **Dálková biometrická identifikace v reálném čase** na veřejně přístupných místech pro vymáhání práva. Výjimkou může být cílené pátrání po vybraných obětech. Odemknutí telefonu ověřuje totožnost držitele.
+
+---
 
 ### Kdy jde o vysoké riziko
 
@@ -634,31 +811,36 @@ První cesta vede přes produktovou regulaci. AI je výrobkem nebo bezpečnostn�
 | Základní služby | Hodnocení nároku na veřejnou podporu nebo úvěruschopnosti člověka. |
 | Vymáhání práva, migrace a justice | Vybrané hodnocení důkazů, posuzování žádostí o azyl, pomoc soudci s aplikací práva na konkrétní případ. |
 
-U přílohy III může být rozhodující, zda systém významně ovlivňuje výsledek a představuje významné riziko. Úzce vymezený přípravný či administrativní úkol může při splnění podmínek spadat do výjimky. Poskytovatel musí závěr zdokumentovat. Systém z přílohy III provádějící profilování fyzických osob se považuje za vysoce rizikový vždy.
+U přílohy III zkoumej vliv systému na rozhodnutí a závažnost rizika. U úzkého přípravného úkolu může poskytovatel doložit zákonnou výjimku. Pokud systém z přílohy III profiluje lidi, je vždy vysoce rizikový.
 
-**Poskytovatel** průběžně řídí rizika, kontroluje relevanci a reprezentativnost dat, testuje přesnost, odolnost a kybernetickou bezpečnost. Vede technickou dokumentaci, umožní protokolování, dodá návod, navrhne lidský dohled, zajistí posouzení shody a sleduje systém po nasazení. **Zavádějící subjekt** postupuje podle návodu, zajistí kompetentní dohled, kontroluje vstupy ve své moci a reaguje na selhání. Vybrané subjekty, zejména veřejné instituce v příslušných případech, předem posuzují dopad na základní práva.
+**Poskytovatel** řídí rizika, kontroluje kvalitu a reprezentativnost dat, testuje přesnost, odolnost a bezpečnost. Zajistí dokumentaci, logování, návod, lidský dohled, posouzení shody a sledování po nasazení.
 
-Smysluplný lidský dohled vyžaduje, aby člověk rozuměl omezením systému, mohl výstup ověřit, odmítnout a provoz případně zastavit. Formální potvrzování všech doporučení chyby snadno přenese do konečného rozhodnutí.
+**Zavádějící subjekt** dodržuje návod, kontroluje vstupy a reaguje na selhání. Vybrané subjekty včetně úřadů v určených případech předem posoudí dopad na základní práva.
+
+**Lidský dohled** vyžaduje člověka, který zná omezení systému, ověří výstup a má pravomoc jej odmítnout nebo provoz zastavit.
 
 ### Generativní AI, GPAI a instituce
 
-**Generativní AI** vytváří obsah. **GPAI** (*General-Purpose Artificial Intelligence*) označuje model pro obecné účely schopný plnit široké spektrum odlišných úkolů a začlenění do různých systémů. Tentýž model může být základem zákaznického chatbota i nástroje pro výběr zaměstnanců. Riziko výsledné aplikace závisí na konkrétním použití.
+**Generativní AI** vytváří obsah. **GPAI** (*General-Purpose Artificial Intelligence*) označuje AI pro obecné účely. Stejný model může pohánět chatbota i výběr zaměstnanců. Riziko závisí na konkrétním použití.
 
-Poskytovatelé GPAI mají zejména dokumentovat model, poskytovat potřebné informace navazujícím vývojářům, zavést postup pro dodržování unijního autorského práva a zveřejnit dostatečně podrobné shrnutí tréninkového obsahu. U modelů se systémovým rizikem přibývá hodnocení modelu, zmírňování systémových rizik, hlášení závažných incidentů a zabezpečení.
+Poskytovatel GPAI dokumentuje model, informuje navazující vývojáře, zavádí pravidla pro dodržování unijního autorského práva a zveřejňuje dostatečně podrobné shrnutí tréninkového obsahu.
 
-Pravidla transparentnosti rozlišují informování člověka při přímé interakci, pokud povaha AI není zjevná, technické strojově čitelné označení syntetického obsahu poskytovatelem a povinnost zavádějícího subjektu přiznat umělý původ například u deepfake. U uměleckého díla se způsob zveřejnění přizpůsobuje jeho povaze.
+U modelů se systémovým rizikem přibývá hodnocení modelu, zmírňování systémových rizik, hlášení závažných incidentů a zabezpečení.
 
-**Instituce.** Na úrovni EU působí Evropský úřad pro AI v rámci Komise zejména v oblasti GPAI a Evropská rada pro AI koordinuje členské státy. České rozdělení rolí probírané ve výuce předpokládá tyto úlohy.
+**Kdo označuje obsah vytvořený AI?**
+
+- **Poskytovatel** informuje člověka, že jedná s AI, pokud to není zjevné. Syntetický obsah označuje strojově čitelně.
+- **Zavádějící subjekt** přizná umělý původ deepfake, věrohodné napodobeniny obrazu či zvuku. U umění způsob přizpůsobí dílu.
+
+**Instituce.** Evropský úřad pro AI při Komisi řeší zejména GPAI. Evropská rada pro AI koordinuje státy. V ČR se vedle odvětvového dozoru ve výuce rozlišují čtyři role.
 
 - Ministerstvo průmyslu a obchodu (MPO) koordinuje zavádění pravidel.
 - Český telekomunikační úřad (ČTÚ) vykonává dozor nad trhem.
 - Úřad pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ) oznamuje subjekty posuzování shody.
-- Česká agentura pro standardizaci (ČAS) zajišťuje regulatorní sandbox, tedy kontrolované prostředí pro zkoušení inovací.
-
-U konkrétního výrobku se zohlední i odvětvový dozor.
+- Česká agentura pro standardizaci (ČAS) zajišťuje regulatorní sandbox pro kontrolované testování inovací.
 
 ### Tři situace ze semináře
 
-1. **Bazén nasadí chatbota pro dotazy na otevírací dobu.** Podstatné je informování o interakci s AI a omezení sběru údajů. Poskytování provozních informací samo nezakládá vysoké riziko.
-2. **Firma automaticky řadí uchazeče o práci.** Pořadí může rozhodnout, koho personalista vůbec uvidí. Proto se řeší vysoké riziko, diskriminace v datech, možnost lidské kontroly a dokumentace rozhodnutí.
-3. **Úřad práce posuzuje nárok na dávku.** Rozhodnutí zásadně ovlivňuje život člověka. Vedle AI Actu se zkoumá právní základ zpracování, pravidla automatizovaného rozhodování podle obecného nařízení o ochraně osobních údajů (GDPR, *General Data Protection Regulation*) a možnost účinně napadnout výsledek. Pouhé přepsání formuláře do elektronické podoby by vyžadovalo odlišné posouzení.
+1. **Chatbot bazénu** sděluje otevírací dobu. Řeš transparentnost a rozsah sbíraných údajů. Jde o běžnou informační službu.
+2. **Řazení životopisů** ovlivní výběr uchazečů. Jde typicky o vysoké riziko. Hodnoť diskriminaci v datech a lidskou kontrolu. U odvozování emocí z tváře nejdřív prověř zákaz.
+3. **Nárok na dávku** zásadně ovlivňuje život člověka. Vedle vysokého rizika řeš právní základ, možnost obrany a automatizované rozhodování podle obecného nařízení o ochraně osobních údajů (GDPR, *General Data Protection Regulation*).
