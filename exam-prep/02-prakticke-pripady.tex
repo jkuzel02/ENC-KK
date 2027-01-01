@@ -1,0 +1,468 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setdefaultlanguage{czech}
+
+\setmainfont{Latin Modern Sans}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}
+
+\usepackage[a4paper,margin=1.3cm,top=1.4cm,bottom=1.4cm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage[
+  unicode=true,
+  bookmarks=true,
+  bookmarksopen=true,
+  colorlinks=true,
+  linkcolor=navy,
+  urlcolor=navy
+]{hyperref}
+
+\definecolor{navy}{HTML}{1B365D}
+\definecolor{slate}{HTML}{4A5568}
+\definecolor{bglight}{HTML}{F4F6F9}
+\definecolor{bgctrl}{HTML}{EBF1F6}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{slate}ENC-KK (2026) — Praktická příprava}
+\fancyhead[R]{\footnotesize\color{slate}\leftmark}
+\fancyfoot[C]{\footnotesize\color{slate}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\titleformat{\section}{\large\bfseries\color{navy}}{}{0pt}{}[\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries\color{navy}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{6pt}{4pt}
+\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1.5pt,topsep=1.5pt,parsep=0pt}
+
+\newtcolorbox{zadani}{
+  colback=bglight,
+  colframe=navy,
+  boxrule=0.5pt,
+  leftrule=3pt,
+  arc=2pt,
+  left=6pt,right=6pt,top=4pt,bottom=4pt,
+  fontupper=\small
+}
+
+\newtcolorbox{otazkabox}[1]{
+  colback=white,
+  colframe=navy!50,
+  boxrule=0.4pt,
+  arc=2pt,
+  left=6pt,right=6pt,top=4pt,bottom=4pt,
+  breakable,
+  title={\small\textbf{#1}},
+  coltitle=navy,
+  colbacktitle=bglight,
+  toptitle=3pt,bottomtitle=3pt
+}
+
+\newcommand{\ctrlf}[2]{\colorbox{bgctrl}{\footnotesize\texttt{Ctrl+F}} \textbf{#1} $\rightarrow$ \texttt{#2}}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries\color{navy} Kyberkriminalita (ENC-KK 2026) — Tahák na případy}\\[1pt]
+  {\footnotesize\color{slate} Stručné postupy řešení (návrhy řešení — kurz neuvádí oficiální klíč)}\\
+  {\footnotesize\color{slate} Všechny odkazy \colorbox{bgctrl}{\scriptsize\texttt{Ctrl+F}} ukazují na soubory ve složce \texttt{class/Předpisy/}.}
+\end{center}
+
+\section{Seminář 1}
+
+\subsection{Případ 1 — Bývalý zaměstnanec, cloud v Německu a smazané logy}
+
+\begin{zadani}
+\textbf{Zadání:} Bývalý zaměstnanec IT společnosti využil po skončení pracovního poměru ponechané přihlašovací údaje. Z domova se přihlásil do cloudového úložiště společnosti (fyzicky umístěného na serverech v Německu), stáhl kompletní databázi klientů a následně spustil skript, který smazal přístupové logy.
+\end{zadani}
+
+\begin{otazkabox}{1. Co v tomto případě z právního i technického hlediska představuje „počítačový systém“ a „data“?}
+\begin{itemize}
+  \item \textbf{Technicky:} systém = servery v DE + cloudová aplikace (a domácí PC jako klient); data = DB klientů, loginy, přístupové logy, mazací skript.
+  \item \textbf{Právně:} systém = nejen HW, ale i SW a data nutná k provozu/ochraně (včetně cloudu a logů); data = vše zpracovatelné systémem (DB i skript).
+  \item \ctrlf{TZ.pdf}{Počítačovým systémem} (\S~136a) \quad|\quad \ctrlf{Směrnice 2013\_40\_EU.pdf}{počítačovými údaji} (čl.~2)
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Jedná se o ryzí kyberkriminalitu (computer-bound crime), nebo o tradiční majetkovou/hospodářskou kriminalitu spáchanou přes internet (computer-facilitated crime)?}
+\begin{itemize}
+  \item \textbf{Přihlášení + smazání logů skriptem $\Rightarrow$ ryzí (\emph{computer-bound}):} bez PC/systému nejde provést, útok míří přímo na data.
+  \item \textbf{Stažení DB klientů $\Rightarrow$ přesah do tradiční (\emph{computer-facilitated}):} seznam klientů (obchodní tajemství) mohl dřív ukrást i v šanonu, PC to jen usnadnilo.
+  \item \textbf{Chyták:} platné heslo po vyhazovu (chyba offboardingu) čin neomlouvá — i bez „hacknutí“ jde o neoprávněné užití a vymazání dat.
+  \item \ctrlf{TZ.pdf}{vymaže} (\S~230 odst.~2 písm.~a), b) TZ) \quad|\quad \emph{Pojmy ryzí/tradiční jsou z přednášky, ne ze zákona.}
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{3. Jaké právní problémy přináší fakt, že pachatelské jednání proběhlo v ČR, ale data byla uložena v cizím státě (pojem kyberprostor vs. teritorialita)?}
+\begin{itemize}
+  \item \textbf{Rozpor:} právo platí podle hranic státu (\emph{teritorialita}), kyberprostor hranice nemá.
+  \item \textbf{1) Kdo soudí (jurisdikce):} ČR má pravomoc (jednal z ČR), ale i DE (server + následek) $\Rightarrow$ \textbf{pozitivní kompetenční konflikt}.
+  \item \textbf{2) Jak vzít důkazy (vymahatelnost):} policie ČR nesmí sama na servery v DE $\Rightarrow$ musí přes EU spolupráci (\textbf{e-Evidence} / EIO) $\Rightarrow$ zdržení a riziko ztráty logů/záloh.
+  \item \ctrlf{TZ.pdf}{území České republiky} (\S~4 odst.~2 písm.~a)) \quad|\quad \ctrlf{eEvidence.pdf}{předávací} (EU 2023/1543)
+\end{itemize}
+\end{otazkabox}
+
+\newpage
+\subsection{Případ 2 — Ransomware v krajské nemocnici}
+
+\begin{zadani}
+\textbf{Zadání:} Krajská nemocnice byla zasažena škodlivým kódem (ransomware), který zašifroval pacientskou dokumentaci a odstavil diagnostické přístroje. Útočníci požadují výkupné v kryptoměně za zaslání dešifrovacího klíče a vyhrožují zveřejněním citlivých zdravotnických dat.
+\end{zadani}
+
+\begin{otazkabox}{1. Jak tento incident klasifikovat z hlediska základních pojmů: kybernetická hrozba, kybernetický útok a bezpečnostní incident?}
+\begin{itemize}
+  \item \textbf{Kybernetická hrozba:} potenciální nebezpečí (existence ransomwaru/útočníků a nově i hrozba zveřejnění ukradených dat).
+  \item \textbf{Kybernetický útok:} samotná úmyslná akce útočníků (nasazení ransomwaru, zašifrování dat, odstavení přístrojů, vydírání).
+  \item \textbf{Bezpečnostní incident:} skutečný negativní dopad na provoz a data nemocnice (data zašifrovaná, přístroje stojí — nejde jen o „událost“ bez následku).
+  \item \emph{Pojmy jsou z Přednášky~1 a Přednášky~6 (ZKB 264/2025~Sb. není ve složce \texttt{Předpisy/}).}
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Které atributy bezpečnosti informací (důvěrnost, integrita, dostupnost -- CIA triad) byly útokem porušeny?}
+\begin{itemize}
+  \item \textbf{Dostupnost (A):} jednoznačně porušena — pacientská dokumentace je zašifrovaná a diagnostické přístroje jsou odstavené.
+  \item \textbf{Integrita (I):} jednoznačně porušena — ransomware neoprávněně změnil (zašifroval) soubory/data.
+  \item \textbf{Důvěrnost (C):} porušena, pokud útočníci data skutečně exfiltrovali (dvojité vydírání); v praxi nutno ověřit, zda neblafují.
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{3. Jak se liší náhled veřejného práva (kybernetická bezpečnost) a trestního práva na tento jediný útok?}
+\begin{itemize}
+  \item \textbf{Veřejné právo (řeší nemocnici — provoz, prevenci a hlášení):}
+    \begin{itemize}
+      \item \textbf{Nový ZKB (264/2025~Sb.):} nemocnice = regulovaný subjekt $\Rightarrow$ \textbf{prvotní hlášení NÚKIB do 24~hodin} od zjištění + kontrola bezpečnostních opatření a obnova provozu.
+      \item \textbf{GDPR:} porušení zabezpečení zdravotnických dat $\Rightarrow$ nemocnice (správce) hlásí \textbf{ÚOOÚ do 72~hodin} od zjištění.
+    \end{itemize}
+  \item \textbf{Trestní právo (řeší pachatele — vyšetřování policií, vina a trest):}
+    \begin{itemize}
+      \item Neoprávněný zásah do systému a dat (\S~230 TZ, navíc přísnější \textbf{\S~230 odst.~4 písm.~c)} za dopad na \textbf{zdraví osob}) + \textbf{vydírání} (\S~175 TZ — výkupné pod pohrůžkou zveřejnění dat).
+    \end{itemize}
+  \item \ctrlf{TZ.pdf}{vymaže} (\S~230) \quad|\quad \ctrlf{TZ.pdf}{Vydírání} (\S~175) \quad|\quad \ctrlf{GDPR.pdf}{Článek 33} (72~h)
+\end{itemize}
+\end{otazkabox}
+
+\newpage
+\subsection{Případ 3 — DDoS útok na web veřejné instituce (hacktivismus)}
+
+\begin{zadani}
+\textbf{Zadání:} Skupina aktivistů zorganizovala koordinovaný přetěžovací útok (DDoS) na webové stránky veřejné instituce na protest proti projednávanému zákonu. Web byl nefunkční po dobu 18 hodin. Aktivisté tvrdí, že šlo o formu nenásilného politického protestu a uplatnění svobody projevu.
+\end{zadani}
+
+\begin{otazkabox}{1. Naplňuje DDoS útok znaky kybernetického útoku proti dostupnosti systému?}
+\begin{itemize}
+  \item \textbf{Ano.} DDoS (zahlcení serveru/linky požadavky z mnoha zdrojů) cílí přímo na \textbf{dostupnost (A z CIA triády)} — web veřejné instituce nejel 18~hodin.
+  \item \textbf{Právně:} neoprávněný zásah do systému a úmysl omezit jeho funkčnost (\S~230 odst.~2 písm.~d) + odst.~3 písm.~b) TZ; u veřejné instituce může hrozit i přísnější odst.~4 písm.~a) organizovaná skupina nebo písm.~c) závažný dopad na fungování státu).
+  \item \ctrlf{TZ.pdf}{omezit funkčnost} (\S~230 odst.~3 písm.~b)) \quad|\quad \ctrlf{Směrnice 2013\_40\_EU.pdf}{Článek 4}
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Lze hacktivismus právně odlišit od běžné kyberkriminality, nebo je pohnutka z hlediska trestní odpovědnosti irelevantní?}
+\begin{itemize}
+  \item \textbf{Pro samotnou vinu (trestní odpovědnost) je politická pohnutka irelevantní:} zákon „hacktivismus“ nezná jako omluvu. Kdo úmyslně shodí cizí web, páchá trestný čin bez ohledu na ideály.
+  \item \textbf{Kde se pohnutka projeví:} až při \textbf{určování výše trestu} (polehčující/přitěžující okolnosti — nešlo o zisk/vydírání, ale šlo o organizovanou skupinu a 18h výpadek).
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{3. Kde leží hranice mezi legitimním vyjádřením názoru na internetu a protiprávním zásahovým jednáním?}
+\begin{itemize}
+  \item \textbf{Hranice:} svoboda projevu končí tam, kde začíná \textbf{neoprávněný technický zásah do cizího systému} a omezování práv ostatních.
+  \item \textbf{Legitimní protest:} petice, kritický článek, kampaň na sítích (nikomu nevypínáš server).
+  \item \textbf{Protiprávní zásah:} DDoS vyřadí cizí službu a blokuje přístup občanům — analogie: \emph{demonstrace před úřadem = OK, zabarikádování vchodu na 18~hodin = protiprávní}.
+\end{itemize}
+\end{otazkabox}
+
+% =====================================================================
+\newpage
+\section{Seminář 2}
+
+\subsection{Případ 1 — Nelicencovaný 3D software na firemním PC}
+
+\begin{zadani}
+\textbf{Zadání:} Na vedoucího pracovníka společnosti se obrátil zástupce firmy, která vytváří SW na 3D kreslení, s tím, že jeho produkt byl bez licence provozován na firemních PC. Následně od téhož zástupce byl dodán protokol s MAC adresou daného PC a časové období (několik měsíců). PC bylo prokazatelně jednoho ze zaměstnanců, nicméně ten PC získal od kamaráda a vyčistil, tedy v rámci možností bez reinstalace SW, vyčištění proběhlo právě kvůli možným balastům a divným instalacím SW. Onen „záznam“ o používání nelicencované verze SW byl z období užívání PC ve firmě. Daný SW však zaměstnanec k výkonu své činnosti nepotřebuje a i kdyby ho potřeboval, má ve společnosti konstruktéry s platnými licencemi a podporou od konkurenční firmy. To všechno výše uvedené zaměstnanec uvedl v mailu onomu obchodnímu zástupci. Ten mu opáčil, že má možnost jak z toho ven: Vyčistit PC a prokázat to a dále si koupit licenci za 300~tis.\ a tím validovat instalaci. Zaměstnanec to odmítl s tím, že je bezpředmětné si kupovat licenci SW, kterou nepotřebuje a nikdy ani jako soukromá ani jako zaměstnanec (potažmo firma), potřebovat nebude, protože na pracovišti již podobný SW provozují pod licencí. Na to mu bylo odpovězeno, že se jeho společnosti ozvou jejich právní zástupci za účelem vymáhání škody.
+\end{zadani}
+
+\begin{otazkabox}{1. Jaké právní vztahy naleznete?}
+\begin{itemize}
+  \item \textbf{Výrobce SW $\leftrightarrow$ zaměstnavatel (firma):} soukromé právo — autorské právo / náhrada škody / bezdůvodné obohacení.
+  \item \textbf{Zaměstnavatel $\leftrightarrow$ zaměstnanec:} pracovněprávní vztah (zákoník práce — používání PC v práci, případná škoda).
+  \item \textbf{Zaměstnanec $\leftrightarrow$ kamarád:} občanskoprávní vztah (převod použitého PC se zbytky SW).
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Kdo ponese případnou odpovědnost?}
+\begin{itemize}
+  \item \textbf{Navenek (vůči výrobci SW):} primárně \textbf{zaměstnavatel (firma)}, pokud PC běželo ve firmě při plnění pracovních úkolů.
+  \item \textbf{Dovnitř (vůči firmě):} \textbf{zaměstnanec} podle zákoníku práce (u nedbalosti max.\ 4,5násobek průměrného výdělku); přímo navenek jen při čistě soukromém excesu.
+  \item \textbf{Důkazní chyták:} samotná \textbf{MAC adresa} od protistrany neprokazuje vědomé užívání SW (mohla běžet telemetrie/služba na pozadí po kamarádovi).
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{3. Bude se jednat o případ spadající pod trestní právo?}
+\begin{itemize}
+  \item \textbf{Ne — primárně soukromé (autorské) právo.} Trestný čin porušení autorského práva (\S~270 TZ) vyžaduje \textbf{úmysl} a zásah \textbf{„nikoli nepatrný“}.
+  \item Tady chybí prokázaný úmysl (PC od kamaráda, snaha vyčistit, SW nepotřebuje, firma má legální konkurenci) + platí zásada \emph{ultima ratio} (trestní právo až jako poslední možnost).
+  \item \ctrlf{TZ.pdf}{autorskému dílu} (\S~270 TZ) \quad|\quad \emph{Autorský zákon není ve složce \texttt{Předpisy/} (viz Přednáška~8).}
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{4. Navrhněte řešení.}
+\begin{itemize}
+  \item \textbf{Neplatit (žádných 300~tis.) a neuznávat dluh} — komunikaci převzít přes vedení/právníka firmy.
+  \item \textbf{Nejdřív forenzní image / IT audit PC, až pak reinstalace!} Okamžitým formátem by firma zničila vlastní důkazy, že SW nikdo aktivně nepoužíval.
+  \item \textbf{Žádat po výrobci řádné důkazy} (jednostranný log s MAC nestačí) + zavést interní pravidlo proti soukromým PC bez čistého firemního image.
+\end{itemize}
+\end{otazkabox}
+
+\newpage
+\subsection{Případ 2 — Neoprávněná registrace správce v systému ISPOP}
+
+\begin{zadani}
+\textbf{Zadání:} Petr vedl obchodní spor se společností EkoServis s.r.o. Zjistil, že informační systém ISPOP umožňuje registraci správce subjektu na základě elektronicky zaslaného registračního formuláře. Petr vyplnil registrační formulář jménem společnosti EkoServis s.r.o., přestože nebyl jejím zaměstnancem ani statutárním zástupcem. Formulář podepsal svým elektronickým podpisem a odeslal prostřednictvím datové schránky. Registrace byla systémem přijata a Petr získal oprávnění pracovat s údaji společnosti v systému. Obhajoval se tím, že systém byl špatně zabezpečen a že žádné heslo neprolomil.
+\end{zadani}
+
+\begin{otazkabox}{1. Jedná se o neoprávněný přístup k počítačovému systému?}
+\begin{itemize}
+  \item \textbf{Ano.} Petr nebyl zaměstnanec ani jednatel EkoServis s.r.o., neměl žádné oprávnění za firmu jednat a podvodnou registrací obešel mechanismus autentizace/autorizace (\S~230 odst.~1 TZ).
+  \item \ctrlf{TZ.pdf}{překoná bezpečnostní opatření} (\S~230 odst.~1 TZ)
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Je podstatné, že zabezpečení systému bylo relativně slabé?}
+\begin{itemize}
+  \item \textbf{Ne.} Zákon vyžaduje překonání \emph{jakéhokoli} bezpečnostního opatření (tady registrační formulář + elektronický podpis + datovka), ne „neprůstřelné“ ochrany.
+  \item Analogie: slabý zámek na brance ti nedává právo vlézt dovnitř.
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{3. Může být naplněn trestný čin i tehdy, pokud pachatel nehackuje systém tradičním způsobem?}
+\begin{itemize}
+  \item \textbf{Ano.} Překonání bezpečnostního opatření (\S~230 odst.~1 TZ) nemusí být exploit ani lámání hesla — stačí \textbf{zneužití slabého procesu, podvodná registrace, sociální inženýrství nebo uvedení systému v omyl}.
+  \item Rozhodující je úmysl získat přístup bez oprávnění.
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{4. Jak by soud pravděpodobně posoudil Petrovu obhajobu?}
+\begin{itemize}
+  \item \textbf{Soud by ji odmítl} — chyba/slabost systému nezbavuje pachatele trestní odpovědnosti.
+  \item Případné nedostatky ISPOP jdou za \textbf{provozovatelem systému} (stát/MŽP), nikoli za EkoServis s.r.o. (oběť), a na Petrově vině nic nemění.
+  \item \textbf{Pozor na přísnější sazbu:} protože šlo o obchodní spor, hrozí i \textbf{\S~230 odst.~3 písm.~a) TZ} (úmysl způsobit jinému škodu/újmu nebo získat prospěch).
+\end{itemize}
+\end{otazkabox}
+
+% =====================================================================
+\newpage
+\section{Seminář 3}
+
+\subsection{Příklad 1 — AI pro třídění životopisů a hodnocení uchazečů (Lidé, s.r.o.)}
+
+\begin{zadani}
+\textbf{Zadání:} Společnost Lidé, s.r.o.\ používá AI systém k automatickému třídění životopisů a hodnocení uchazečů o zaměstnání. Systém analyzuje:
+\begin{itemize}
+  \item Klíčová slova v životopisech
+  \item Historii zaměstnání
+  \item Vzdělání
+  \item Výsledky online testů nebo video pohovorů (např.\ analýza výrazu tváře nebo tónu hlasu)
+\end{itemize}
+\end{zadani}
+
+\begin{otazkabox}{1. Do jaké úrovně rizika tento AI systém zařadíte?}
+\begin{itemize}
+  \item \textbf{Vysoce rizikový AI systém:} systémy určené k náboru a výběru uchazečů o zaměstnání spadají přímo do \textbf{Přílohy~III bodu~4 písm.~a) AI Act} (zásadní dopad na pracovní uplatnění člověka).
+  \item \textbf{Chyták v zadání (bonus):} analýza \emph{výrazu tváře nebo tónu hlasu} při pohovoru — pokud by systém \textbf{odvozoval emoce} v souvislosti s pracovištěm/náborem, naráží to na \textbf{zakázané praktiky (nepřijatelné riziko)} podle \textbf{čl.~5 odst.~1 písm.~f) AI Act} (výjimka jen ze zdravotních/bezpečnostních důvodů).
+  \item \ctrlf{AI ACT.pdf}{náboru nebo výběru} (Příloha~III) \quad|\quad \ctrlf{AI ACT.pdf}{odvozování emocí} (čl.~5)
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Jaké požadavky musí provozovatel tohoto AI systému splňovat?}
+\begin{itemize}
+  \item \textbf{Pozor na role:} AI Act rozlišuje \emph{poskytovatele} (výrobce — čl.~9--15: řízení rizik, robustnost, přesnost, dokumentace) a \emph{zavádějící subjekt} (provozovatel, tady Lidé, s.r.o. — \textbf{čl.~26}).
+  \item \textbf{Povinnosti provozovatele (Lidé, s.r.o.):}
+    \begin{itemize}
+      \item používat AI podle návodu a zajistit \textbf{lidský dohled} proškolenou osobou (ne slepý automat — srov.\ i \textbf{čl.~22 GDPR}),
+      \item hlídat \textbf{kvalitu, reprezentativnost a nediskriminačnost vstupních dat} + \textbf{uchovávat logy} (min.\ 6~měsíců, pokud je ovládá),
+      \item \textbf{informovat uchazeče/zaměstnance}, že je hodnotí vysoce rizikový AI systém (transparentnost),
+      \item \textbf{sledovat provoz} a při riziku/incidentu pozastavit používání a hlásit poskytovateli a dozorovému orgánu.
+    \end{itemize}
+  \item \ctrlf{AI ACT.pdf}{Povinnosti zavádějících subjektů} (čl.~26) \quad|\quad \ctrlf{GDPR.pdf}{Článek 22} (automatizované rozhodování)
+\end{itemize}
+\end{otazkabox}
+
+\newpage
+\subsection{Příklad 2 — Zákaznický AI chatbot (Kryté bazény, s.r.o.)}
+
+\begin{zadani}
+\textbf{Zadání:} Podnik Kryté bazény, s.r.o.\ nasadí AI systém jako chatbota, který odpovídá na dotazy zákazníků, pomáhá s objednávkami, poskytuje informace o produktech a řeší základní problémy.
+\end{zadani}
+
+\begin{otazkabox}{1. Do jakého stupně rizika byste tento systém zařadili?}
+\begin{itemize}
+  \item \textbf{Omezené (limitované) riziko:} běžný chatbot určený k přímé interakci s lidmi nemá zásadní dopad na práva ani zdraví, ale vyžaduje transparentnost podle \textbf{čl.~50 AI Act}.
+  \item \emph{Kategorizace v \texttt{AI ACT.pdf}:} čl.~5 (nepřijatelné/zakázané) $\rightarrow$ čl.~6 + Příloha~III (vysoké) $\rightarrow$ čl.~50 (omezené/transparentnost) $\rightarrow$ zbytek (minimální).
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Jaké podmínky musí provozovatel splňovat?}
+\begin{itemize}
+  \item \textbf{Transparentnost (čl.~50 odst.~1 AI Act):} jasně \textbf{informovat zákazníka, že komunikuje s AI} (ne se skutečným člověkem), není-li to zřejmé z kontextu.
+  \item \textbf{Pozor na chyták (role):} těžká dokumentace tréninku a hodnocení systémových rizik platí pro \emph{vývojáře obecných modelů (GPAI)} nebo vysoce rizikové systémy, \textbf{ne} pro firmu, která jen nasadí chatbota. \emph{(Poskytovatel podle čl.~50 odst.~2 řeší strojově čitelné označení syntetického obsahu.)}
+  \item \textbf{Mimo AI Act (praxe):} pohlídat \textbf{GDPR} (pokud chatbot sbírá osobní údaje z objednávek) a nabídnout možnost přepnout na člověka.
+  \item \ctrlf{AI ACT.pdf}{Článek 50} (transparentnost) \quad|\quad \ctrlf{GDPR.pdf}{Článek 13} (informační povinnost)
+\end{itemize}
+\end{otazkabox}
+
+\newpage
+\subsection{Příklad 3 — AI pro posuzování žádostí o sociální dávky (Úřad práce)}
+
+\begin{zadani}
+\textbf{Zadání:} Úřad práce používá AI systém k automatickému posuzování žádostí o:
+\begin{itemize}
+  \item Příspěvek na bydlení
+  \item Dávky v hmotné nouzi
+  \item Rodičovský příspěvek
+  \item Podporu v nezaměstnanosti
+\end{itemize}
+Systém analyzuje údaje z formulářů, databází a předchozích rozhodnutí, aby:
+\begin{itemize}
+  \item Vyhodnotil oprávněnost žadatele
+  \item Určil výši dávky
+  \item Odhalil možné podvody
+\end{itemize}
+\end{zadani}
+
+\begin{otazkabox}{1. Do jaké úrovně rizika tento AI systém zařadíte?}
+\begin{itemize}
+  \item \textbf{Vysoce rizikový AI systém:} systémy veřejných orgánů k hodnocení nároků na základní dávky a služby veřejné podpory (udělení, snížení, zrušení) spadají přímo pod \textbf{Přílohu~III bod~5 písm.~a) AI Act}.
+  \item \ctrlf{AI ACT.pdf}{veřejné podpory} (Příloha~III bod~5a)
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Jaké požadavky musí provozovatel tohoto AI systému splňovat?}
+\begin{itemize}
+  \item \textbf{Základní povinnosti zavádějícího subjektu (čl.~26 AI Act — stejné jako Příklad~1):}
+    \begin{itemize}
+      \item používat AI podle návodu a zajistit \textbf{lidský dohled} proškolenou osobou (srov.\ i \textbf{čl.~22 GDPR} — žádost nesmí zamítnout slepý automat),
+      \item hlídat kvalitu, reprezentativnost a nediskriminačnost vstupních dat + uchovávat logy (min.\ 6~měsíců, pokud je ovládá),
+      \item \textbf{informovat žadatele o dávky}, že jejich žádost posuzuje vysoce rizikový AI systém,
+      \item sledovat provoz a při riziku/incidentu pozastavit používání a hlásit.
+    \end{itemize}
+  \item \textbf{NAVÍC pro veřejný orgán:}
+    \begin{itemize}
+      \item \textbf{Posouzení dopadu na základní práva (FRIA — čl.~27 AI Act):} před nasazením vyhodnotit dopad na práva občanů a oznámit dozorovému orgánu.
+      \item \textbf{Registrace v databázi EU (čl.~49 AI Act):} veřejný orgán musí použití systému zaregistrovat v EU databázi.
+    \end{itemize}
+  \item \ctrlf{AI ACT.pdf}{Článek 27} (dopad na základní práva) \quad|\quad \ctrlf{AI ACT.pdf}{Článek 49} (registrace)
+\end{itemize}
+\end{otazkabox}
+
+\newpage
+\subsection{Případ 4 (GDPR) — Rozsudek C-439/19 (Lotyšsko, trestné body řidičů)}
+
+\begin{zadani}
+\textbf{Zadání:} B je fyzická osoba, které byly za dopravní přestupky uloženy trestné body. Lotyšské ředitelství pro bezpečnost silničního provozu (CSDD) je zaznamenalo do národního registru vozidel a řidičů. Podle lotyšského zákona jsou tyto údaje o trestných bodech \textbf{veřejně přístupné} — získat je může \textbf{kdokoli} (bez prokazování zvláštního zájmu), a to přímo z CSDD i přes \textbf{komerční subjekty} zabývající se opakovaným použitím údajů. B podal ústavní stížnost pro porušení práva na soukromí.
+\end{zadani}
+
+\begin{otazkabox}{1. Zvažte argumenty jednotlivých stran sporu.}
+\begin{itemize}
+  \item \textbf{Řidič (B):} trestné body jsou citlivý údaj, který má zůstat mezi občanem a úřadem; plošné zveřejnění každému a komerční přeprodej jsou nepřiměřený zásah do soukromí.
+  \item \textbf{Stát (Lotyšsko):} bezpečnost silničního provozu (odstrašení, veřejná kontrola) a transparentnost / otevřená data.
+  \item \textbf{Rozhodující úvaha:} úřady a policie si body umí dohledat interně — není nutné je vyvěsit \emph{každému} bez prokázaného důvodu ani je dávat firmám k byznysu.
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Vyhledejte dotčená ustanovení GDPR (a výsledek SDEU).}
+\begin{itemize}
+  \item \textbf{Článek 10 GDPR:} údaje o rozsudcích a trestných činech — SDEU potvrdil, že \textbf{trestné body za dopravní přestupky spadají pod čl.~10} (přísný režim, jen pod kontrolou orgánu veřejné moci).
+  \item \textbf{Článek 5 odst.~1 GDPR} (zásady — zejména minimalizace/přiměřenost) a \textbf{článek 6 odst.~1 písm.~e) GDPR} (veřejný zájem / výkon veřejné moci).
+  \item \textbf{Výsledek (SDEU, snímek~10):} GDPR \textbf{brání} národnímu zákonu, který zpřístupňuje trestné body \emph{komukoli bez zvláštního zájmu} i \emph{komerčním subjektům k opakovanému použití}.
+  \item \ctrlf{GDPR.pdf}{Článek 10} \quad|\quad \ctrlf{GDPR.pdf}{Článek 5} \quad|\quad \ctrlf{GDPR.pdf}{Článek 6}
+\end{itemize}
+\end{otazkabox}
+
+% =====================================================================
+\newpage
+\section{Seminář 4}
+
+\subsection{Případ 1 — Odpojení organizace kritické infrastruktury od internetu}
+
+\begin{zadani}
+\textbf{Zadání:} Kolega z vládního CERT se na Vás obrátil s dotazem, jak má postupovat, pokud z důvodu zamezení dalšího šíření závažného kybernetického bezpečnostního incidentu potřebuje kontaktovat poskytovatele internetového připojení (ISP) organizace, která je správcem informačního systému kritické informační infrastruktury, a informovat jej o potřebě okamžitého odpojení dané organizace od internetu. Vyberte jednu či více vhodných bezprostředních reakcí a své rozhodnutí stručně odůvodněte:
+\begin{itemize}
+  \item[\textbf{A.}] Sdělit kolegovi, aby z pozice autority vládního CERT okamžitě nařídil ISP danou organizaci odpojit.
+  \item[\textbf{B.}] Bezodkladně se samostatně obrátit na ISP a sdělit mu, aby danou organizaci odpojil.
+  \item[\textbf{C.}] Bezodkladně se samostatně obrátit na zástupce organizace nalezeného na internetu s žádostí o více informací.
+  \item[\textbf{D.}] Od kolegy z vládního CERT si vyžádat více informací k incidentu pro podrobné posouzení.
+  \item[\textbf{E.}] Nasdílet informace o incidentu komunitě na veřejné platformě (GitHub, Discord aj.).
+  \item[\textbf{F.}] Sdělit kolegovi, že jím navrhované řešení není v žádném případě možné.
+  \item[\textbf{G.}] Obrátit se s dotazem na další postup na nadřízeného nebo jiného kolegu.
+  \item[\textbf{H.}] Připravit návrh možných variant řešení situace.
+\end{itemize}
+\end{zadani}
+
+\begin{otazkabox}{Vhodné bezprostřední reakce a odůvodnění}
+\begin{itemize}
+  \item \textbf{Správně: D, G, H}
+    \begin{itemize}
+      \item \textbf{D:} bez detailních faktů o incidentu nelze rozhodovat o tak zásadním kroku, jako je odpojení KII.
+      \item \textbf{G:} eskalace na nadřízeného / právníka — nesmí o tom rozhodovat jeden člověk na vlastní pěst.
+      \item \textbf{H:} připravit varianty řešení (např.\ kontaktovat samotnou organizaci přes \emph{oficiálně nahlášené kontakty}, nebo zvolit mírnější blokaci IP/portů než úplné odpojení).
+    \end{itemize}
+  \item \textbf{Proč NE ostatní:}
+    \begin{itemize}
+      \item \textbf{A, B:} bez zákonného podkladu / formálního rozhodnutí (např.\ opatření NÚKIB podle ZKB 264/2025~Sb.) nelze ISP „na zavolání“ nařídit odpojení KII.
+      \item \textbf{C:} negooglit náhodné kontakty — KII má oficiálně nahlášené kontaktní údaje podle ZKB.
+      \item \textbf{E:} veřejné sdílení incidentu KII na Discord/GitHub = porušení mlčenlivosti a pomoc útočníkům.
+      \item \textbf{F:} není to úplně nemožné — v krajním případě a zákonnou cestou (formální opatření NÚKIB) to lze.
+    \end{itemize}
+\end{itemize}
+\end{otazkabox}
+
+\newpage
+\subsection{Případ 2 — Penetrační testování a stresový phishing (dotaz na vládní CERT)}
+
+\begin{zadani}
+\textbf{Zadání:} Občan-zaměstnanec soukromé společnosti, která je provozovatelem základní služby dle \S~2 písm.~k) ZKB, se na vládní CERT obrátil s dotazem na vhodnost postupu při provádění penetračního testování v organizaci jeho zaměstnavatele. Dle dotazu došlo k rozeslání velmi sofistikovaných phishingových e-mailů a následně k porušení vnitřních předpisů zaměstnavatele, neboť nebyly dodrženy standardní procedury pro nahlašování podvodných e-mailů. Občan se rovněž dotazuje na vznik odpovědnosti zaměstnavatele nebo osoby provádějící penetrační testování při způsobení škody na majetku a nemajetkové újmy zaměstnancům z důvodu úmyslného vystavení stresové situaci (e-maily navozovaly dojem možné okamžité velké finanční újmy).
+\end{zadani}
+
+\begin{otazkabox}{Jak byste mu jako zaměstnanec vládního CERT odpověděli?}
+\begin{itemize}
+  \item \textbf{1) Vymezení působnosti (co CERT nedělá):} vládní CERT \textbf{neposkytuje individuální právní poradenství}, neřeší porušení vnitřních předpisů firmy ani nerozhoduje spory o náhradu škody / nemajetkové újmy.
+    \begin{itemize}
+      \item \emph{Kam odkázat:} pracovněprávní spory a stres $\rightarrow$ \textbf{Státní úřad inspekce práce / právník}; náhrada škody / újmy $\rightarrow$ \textbf{civilní soud / právník}; kyberbezpečnost regulovaného subjektu $\rightarrow$ podnět na \textbf{NÚKIB}.
+    \end{itemize}
+  \item \textbf{2) Obecný pohled na penetrační testování (phishing):} testování je legitimní nástroj, \textbf{ale} musí být řádně \textbf{schválené a smluvně vymezené} (\emph{rules of engagement}), \textbf{přiměřené} (nevyvolávat nepřiměřený stres či hrozbu okamžité velké finanční újmy) a doplněné o následné \textbf{vysvětlení/školení (debriefing)}.
+  \item \textbf{3) Obecná odpovědnost (bez závazného posouzení):} vůči zaměstnanci odpovídá primárně \textbf{zaměstnavatel} (test si objednal a odpovídá za pracovní prostředí); \textbf{pentester/dodavatel} odpovídá zaměstnavateli podle smlouvy (zejm.\ pokud překročil schválený rozsah).
+  \item \emph{Poznámka: starší citace „\S~2 písm.~k) ZKB“ odpovídá dřívějšímu ZKB (181/2014~Sb.); od 2025 platí nový ZKB 264/2025~Sb.\ („regulovaná služba“).}
+\end{itemize}
+\end{otazkabox}
+
+\newpage
+\subsection{Případ 3 — Ransomware, únik dat a pokuta od ÚOOÚ a NÚKIB}
+
+\begin{zadani}
+\textbf{Zadání:} Společnost utrpěla masivní ransomware útok a došlo k úniku osobních údajů klienta. ÚOOÚ i NÚKIB zahájily správní řízení. Může firma argumentovat, že je obětí trestného činu, a proto by neměla dostat pokutu?
+\end{zadani}
+
+\begin{otazkabox}{Odpověď a odůvodnění}
+\begin{itemize}
+  \item \textbf{Ne — být obětí trestného činu firmu nezbavuje správní odpovědnosti.}
+  \item \textbf{Proč:} ÚOOÚ (GDPR) ani NÚKIB (ZKB 264/2025~Sb.) firmu netrestají za to, že byla napadena, ale zkoumají, zda \textbf{splnila své zákonné povinnosti} — tedy zda měla zavedená přiměřená bezpečnostní opatření (prevence, zálohy, řízení přístupů, patchování) a zda incident \textbf{včas ohlásila}.
+  \item \textbf{Kdy by pokutu nemusela dostat:} pokud prokáže, že zabezpečení odpovídalo stavu techniky a riziku (udělala maximum, co šlo rozumně žádat) a útok včas nahlásila — samotný útok pak není automaticky její chyba.
+  \item \textbf{Dvě oddělené roviny:}
+    \begin{itemize}
+      \item \emph{Trestní právo:} firma je \textbf{poškozený} (policie stíhá útočníka za \S~230 TZ).
+      \item \emph{Veřejné/správní právo:} ÚOOÚ (\textbf{72~h}, čl.~33 GDPR) a NÚKIB (\textbf{24~h}, ZKB) posuzují, jestli firma nezanedbala prevenci a hlášení.
+    \end{itemize}
+  \item \ctrlf{GDPR.pdf}{Článek 32} (zabezpečení zpracování) \quad|\quad \ctrlf{GDPR.pdf}{Článek 33} (hlášení do 72~h) \quad|\quad \ctrlf{TZ.pdf}{vymaže} (\S~230 TZ)
+\end{itemize}
+\end{otazkabox}
+
+\end{document}

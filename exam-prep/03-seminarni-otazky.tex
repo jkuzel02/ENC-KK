@@ -1,0 +1,231 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setdefaultlanguage{czech}
+
+\setmainfont{Latin Modern Sans}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}
+
+\usepackage[a4paper,margin=1.3cm,top=1.4cm,bottom=1.4cm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage[
+  unicode=true,
+  bookmarks=true,
+  bookmarksopen=true,
+  colorlinks=true,
+  linkcolor=navy,
+  urlcolor=navy
+]{hyperref}
+
+\definecolor{navy}{HTML}{1B365D}
+\definecolor{slate}{HTML}{4A5568}
+\definecolor{bglight}{HTML}{F4F6F9}
+\definecolor{bgctrl}{HTML}{EBF1F6}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{slate}ENC-KK (2026) — Obecné otázky ze seminářů}
+\fancyhead[R]{\footnotesize\color{slate}\leftmark}
+\fancyfoot[C]{\footnotesize\color{slate}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\titleformat{\section}{\large\bfseries\color{navy}}{}{0pt}{}[\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries\color{navy}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{6pt}{4pt}
+\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1.5pt,topsep=1.5pt,parsep=0pt}
+
+\newtcolorbox{otazkabox}[1]{
+  colback=white,
+  colframe=navy!50,
+  boxrule=0.4pt,
+  arc=2pt,
+  left=6pt,right=6pt,top=4pt,bottom=4pt,
+  breakable,
+  title={\small\textbf{#1}},
+  coltitle=navy,
+  colbacktitle=bglight,
+  toptitle=3pt,bottomtitle=3pt
+}
+
+\newcommand{\ctrlf}[2]{\colorbox{bgctrl}{\footnotesize\texttt{Ctrl+F}} \textbf{#1} $\rightarrow$ \texttt{#2}}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries\color{navy} Kyberkriminalita (ENC-KK 2026) — Diskuzní otázky ze seminářů}\\[1pt]
+  {\footnotesize\color{slate} Stručné vzorové odpovědi napříč Semináři 1--4 (návrhy řešení — kurz neuvádí oficiální klíč)}\\
+  {\footnotesize\color{slate} Všechny odkazy \colorbox{bgctrl}{\scriptsize\texttt{Ctrl+F}} ukazují na soubory ve složce \texttt{class/Předpisy/}.}
+\end{center}
+
+% =====================================================================
+\section{Seminář 1}
+
+\begin{otazkabox}{1. Když se řekne právo, co si představíte? (snímek 3)}
+\begin{itemize}
+  \item Soubor pravidel chování uznaných státem, jejichž dodržování stát vynucuje (soudy, policie, úřady) — liší se tím od morálky nebo doporučení.
+  \item Základní dělení: \textbf{soukromé} (rovnost stran, smlouvy, náhrada škody) vs.\ \textbf{veřejné} (nerovnost — stát rozhoduje, např.\ trestní a správní právo); \textbf{hmotné} (práva/povinnosti) vs.\ \textbf{procesní} (jak se uplatňují).
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Kyberkriminalita / kyberbezpečnost? Co byste osobně udělali/děláte pro zvýšení bezpečnosti na internetu? (snímek 4)}
+\begin{itemize}
+  \item \textbf{Kyberkriminalita:} protiprávní (trestná) činnost, kde je počítač/systém \emph{cíl útoku} nebo \emph{nástroj} (trestní právo — hledá pachatele).
+  \item \textbf{Kyberbezpečnost:} ochrana systémů, sítí a dat před útoky a výpadky (důvěrnost, integrita, dostupnost — CIA; veřejné právo / ZKB 264/2025~Sb.).
+  \item \textbf{Osobní opatření (prakticky):} unikátní hesla ve správci hesel, \textbf{MFA/2FA}, pravidelné aktualizace OS a aplikací, zálohy (offline/3-2-1), obezřetnost u phishingu a odkazů, oddělený admin a běžný účet, šifrování disku.
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{3. Jak byste vlastními slovy definovali počítač a počítačový systém? (snímek 5)}
+\begin{itemize}
+  \item \textbf{Počítač:} zařízení, které na základě programu automatizovaně zpracovává data.
+  \item \textbf{Počítačový systém:} jedno nebo více propojených zařízení zpracovávajících data automaticky, \textbf{včetně dat} uložených či přenášených pro jejich provoz, použití, ochranu a údržbu (např.\ server, cloud, logy).
+  \item \ctrlf{TZ.pdf}{Počítačovým systémem} (\S~136a TZ) \quad|\quad \ctrlf{Směrnice 2013\_40\_EU.pdf}{informačním systémem} (čl.~2)
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{4. Kyberkriminalitu vidět raději úzce vymezenou, nebo pojatou široce? (snímek 5)}
+\begin{itemize}
+  \item \textbf{Úzce (\emph{computer-bound}):} jen útoky přímo na systém a data (hacking, DDoS, malware). Výhoda: jasná hranice. Nevýhoda: nezachytí podvody či vydírání online.
+  \item \textbf{Široce (včetně \emph{computer-facilitated}):} i klasické zločiny páchané přes internet (phishing, bazarové podvody). Výhoda: lepší postih reality. Nevýhoda: skoro všechno dnes „projde“ počítačem.
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{5. Co je kyberprostor? Je to samostatné virtuální prostředí, nebo jen technická infrastruktura? Pozitiva a negativa jeho znaků? (snímek 5)}
+\begin{itemize}
+  \item \textbf{Vymezení:} kombinace \emph{obojího} — technická infrastruktura (sítě, servery) i digitální prostředí, kde vznikají, zpracovávají se a vyměňují informace (viz Přednáška~1, snímek~5: ZKB).
+  \item \textbf{Znaky (+ / $-$):} \emph{globálnost} (okamžité spojení / složité vyšetřování přes hranice), \emph{decentralizovanost} (odolnost proti cenzuře / nikdo ho centrálně neřídí), \emph{otevřenost} (přístup k informacím / snadné šíření útoků a dezinformací), \emph{anonymita/interaktivnost}.
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{6. Proč je tradiční pojetí státní suverenity a hranic v kyberprostoru zpochybňováno? (snímek 5)}
+\begin{itemize}
+  \item Data a útoky procházejí během sekund přes více států — pachatel může být v ČR, server v DE, oběť v USA a VPN v další zemi.
+  \item Vznikají \textbf{spory o jurisdikci} (kdo smí stíhat) a problémy s \textbf{vymahatelností důkazů} (policie nesmí sama zasahovat na serverech v cizím státě bez mezinárodní spolupráce, např.\ e-Evidence).
+  \item \ctrlf{TZ.pdf}{území České republiky} (\S~4 TZ)
+\end{itemize}
+\end{otazkabox}
+
+% =====================================================================
+\newpage
+\section{Seminář 2}
+
+\begin{otazkabox}{1. Jakou mezinárodní úmluvu z oblasti kyberkriminality znáte a čemu se věnuje? (snímek 2)}
+\begin{itemize}
+  \item \textbf{Budapešťská úmluva} (Úmluva Rady Evropy o počítačové kriminalitě, 2001): první globálně významná smlouva o kyberkriminalitě.
+  \item Harmonizuje definice kyberzločinů (neoprávněný přístup, zásah do dat/systému, počítačový podvod), upravuje procesní nástroje (uchování dat) a \textbf{mezinárodní spolupráci} při vyšetřování (24/7 síť).
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Jaký dopad má přijetí Směrnice EU na český právní řád? (snímek 2)}
+\begin{itemize}
+  \item \textbf{Směrnice} (např.\ 2013/40/EU o útocích na informační systémy, nebo NIS2) \textbf{neplatí sama o sobě přímo} jako nařízení (GDPR, AI Act, CRA).
+  \item Stát ji musí ve stanovené lhůtě \textbf{transponovat (přepsat) do českého zákona} — např.\ NIS2 se promítla do nového ZKB \textbf{264/2025~Sb.}
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{3. Který český právní předpis obsahuje hmotněprávní úpravu kyberkriminality? (snímek 2)}
+\begin{itemize}
+  \item \textbf{Trestní zákoník (zákon č.\ 40/2009~Sb.)} — zejména \textbf{\S~230--232} (neoprávněný přístup a zásah do systému/dat, opatření hesla/nástrojů, nedbalostní zásah), plus např.\ \S~209 (podvod), \S~175 (vydírání), \S~270 (autorské právo).
+  \item \emph{(Procesní úprava — jak policie zajišťuje důkazy — je v \textbf{trestním řádu}, 141/1961~Sb.)}
+  \item \ctrlf{TZ.pdf}{Neoprávněný přístup} (\S~230)
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{4. Uveďte příklad nedbalostního a úmyslného kyber trestného činu. (snímek 2)}
+\begin{itemize}
+  \item \textbf{Úmyslný:} \textbf{\S~230 TZ} — hacker cíleně překoná heslo, smaže data nebo spustí DDoS útok (v \S~230 je nutný úmysl).
+  \item \textbf{Nedbalostní:} \textbf{\S~232 TZ} — \emph{neoprávněný zásah do počítačového systému nebo nosiče informací z nedbalosti} (např.\ administrátor hrubým porušením bezpečnostních povinností způsobí značnou škodu nebo vážnou poruchu).
+  \item \ctrlf{TZ.pdf}{z nedbalosti} (\S~232 TZ)
+\end{itemize}
+\end{otazkabox}
+
+% =====================================================================
+\section{Seminář 3}
+
+\begin{otazkabox}{1. Nalezněte v trestním zákoníku příklady úmyslných a nedbalostních trestných činů. (snímek 3)}
+\begin{itemize}
+  \item \textbf{Úmyslné:} \textbf{\S~230 TZ} (neoprávněný přístup / zásah do dat), \textbf{\S~231 TZ} (opatření a přechovávání hesla/nástroje), \textbf{\S~209 TZ} (podvod), \textbf{\S~175 TZ} (vydírání).
+  \item \textbf{Nedbalostní:} \textbf{\S~232 TZ} (neoprávněný zásah do počítačového systému z nedbalosti), mimo kyber oblast např.\ ublížení na zdraví z nedbalosti (\S~148 TZ).
+  \item \ctrlf{TZ.pdf}{Neoprávněný zásah} (\S~230, \S~232)
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Který z kybertrestných činů naplňuje skutkovou podstatu trestného činu podvod a proč? (snímek 3)}
+\begin{itemize}
+  \item Typicky \textbf{phishing, falešné e-shopy / bazarové podvody, „nigerijské“ podvody nebo blagging/CEO fraud} — pachatel \textbf{uvede oběť v omyl} (nebo využije jejího omylu), aby se \textbf{obohatil} a způsobil škodu.
+  \item \emph{Chyták:} u \textbf{\S~120 TZ} lze uvést v omyl i prostřednictvím \textbf{technického zařízení} (zásah do dat/programu), pokud si pachatel takto opatří prospěch.
+  \item \ctrlf{TZ.pdf}{Podvod} (\S~209 TZ) \quad|\quad \ctrlf{TZ.pdf}{technického zařízení} (\S~120 TZ)
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{3. Jaké znaky odlišují vysocerizikový AI systém od běžných modelů? (snímek 3)}
+\begin{itemize}
+  \item \textbf{Zásadní dopad na zdraví, bezpečnost nebo základní práva lidí} — spadá pod \textbf{čl.~6 + Přílohu~III AI Act} (např.\ nábor zaměstnanců, sociální dávky, úvěruschopnost, kritická infrastruktura, biometrie) nebo bezpečnostní součást produktu (Příloha~I).
+  \item Na rozdíl od běžných (minimálně/omezeně rizikových) modelů vyžaduje přísné povinnosti: řízení rizik, kvalitní data, technickou dokumentaci, logování, transparentnost, \textbf{lidský dohled}, přesnost/kyberbezpečnost (čl.~9--15 a čl.~26).
+  \item \ctrlf{AI ACT.pdf}{PŘÍLOHA III}
+\end{itemize}
+\end{otazkabox}
+
+% =====================================================================
+\newpage
+\section{Seminář 4}
+
+\begin{otazkabox}{1. Kdy se dovozce nebo distributor produktu stává výrobcem podle CRA? (snímek 3)}
+\begin{itemize}
+  \item Podle \textbf{čl.~21 CRA} (Akt o kybernetické odolnosti, EU 2024/2847) tehdy, když produkt s digitálními prvky:
+    \begin{enumerate}
+      \item uvede na trh \textbf{pod svým jménem nebo ochrannou známkou}, nebo
+      \item provede \textbf{podstatnou změnu} produktu, který již byl na trh uveden.
+    \end{enumerate}
+  \item Pak přebírá plné povinnosti výrobce (čl.~13 a~14 CRA).
+  \item \ctrlf{CRA.pdf}{považován za výrobce} (čl.~21 CRA)
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{2. Na základě čeho (zákona, znaků) je určen subjekt kritické infrastruktury? (snímek 3)}
+\begin{itemize}
+  \item Podle \textbf{krizového zákona (č.\ 240/2000~Sb.)} a \textbf{ZKB (č.\ 264/2025~Sb.)} — prvek/subjekt, jehož narušení by mělo \textbf{závažný dopad} na bezpečnost státu, zabezpečení základních životních potřeb obyvatelstva, zdraví osob nebo ekonomiku (odvětvová a průřezová kritéria; v ZKB 264/2025~Sb.\ pojem \emph{regulovaná služba} podle vyhlášky 408/2025~Sb.).
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{3. Jaký je rozdíl mezi správcem a provozovatelem informačního systému podle ZKB? (snímek 3)}
+\begin{itemize}
+  \item \textbf{Správce:} určuje \emph{účel a prostředky} zpracování informací (je „vlastník“ / odpovědný za systém a jeho bezpečnost).
+  \item \textbf{Provozovatel:} zajišťuje samotný \emph{technický chod / provoz} systému pro správce (např.\ externí IT firma nebo cloud provider — může ale být i stejný subjekt jako správce).
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{4. Co je to kybernetická bezpečnostní událost / incident? (snímek 3)}
+\begin{itemize}
+  \item \textbf{Událost:} něco, co \emph{může} způsobit narušení bezpečnosti (zatím bez skutečného negativního následku — např.\ pokus o scan portů, podezřelý e-mail).
+  \item \textbf{Incident:} \emph{skutečné} narušení bezpečnosti informací, služeb nebo sítí s reálným negativním dopadem (např.\ zašifrovaný server ransomwaru, výpadek webu, únik dat) — u regulovaných subjektů podléhá hlášení NÚKIB do \textbf{24~h}.
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{5. Vývojář použije k vygenerování kódu generativní AI (ChatGPT, Copilot). Do jaké míry je kód autorskoprávně chráněn a komu patří majetková práva? (snímek 3)}
+\begin{itemize}
+  \item \textbf{Čistý výstup AI bez lidského vkladu:} není v ČR/EU autorsky chráněn (autorské dílo vyžaduje \emph{duševní tvůrčí činnost člověka} — AI nemůže být autor).
+  \item \textbf{Kód výrazně upravený / zakomponovaný člověkem:} chráněná je \textbf{lidská tvůrčí část} (výběr, struktura, úpravy).
+  \item \textbf{Majetková práva:} pokud jde o kód vytvořený zaměstnancem při práci (zaměstnanecké dílo), vykonává majetková práva \textbf{zaměstnavatel}; jinak autor-člověk (plus je nutné hlídat licenční podmínky použitého AI nástroje).
+\end{itemize}
+\end{otazkabox}
+
+\begin{otazkabox}{6. Co znamená požadavek Security by Default podle CRA v kontextu výchozí konfigurace produktu? (snímek 3)}
+\begin{itemize}
+  \item Produkt s digitálními prvky musí být na trh dodáván už v \textbf{co nejbezpečnějším výchozím nastavení} (např.\ žádná výchozí slabá/sdílená hesla, vypnuté zbytečné porty a služby, zapnuté šifrování a automatické bezpečnostní aktualizace, možnost snadného resetu do bezpečného stavu).
+  \item Uživatel nesmí být nucen si bezpečnost „složitě zapínat“ sám až po koupi.
+  \item \ctrlf{CRA.pdf}{PŘÍLOHA I} (základní požadavky na kybernetickou bezpečnost)
+\end{itemize}
+\end{otazkabox}
+
+\end{document}

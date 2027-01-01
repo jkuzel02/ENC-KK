@@ -1,0 +1,506 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setdefaultlanguage{czech}
+
+\setmainfont{Latin Modern Sans}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}
+
+\usepackage[a4paper,margin=1.15cm,top=1.25cm,bottom=1.15cm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage[
+  unicode=true,
+  bookmarks=true,
+  bookmarksopen=true,
+  colorlinks=true,
+  linkcolor=navy,
+  urlcolor=navy
+]{hyperref}
+
+\definecolor{navy}{HTML}{1B365D}
+\definecolor{slate}{HTML}{4A5568}
+\definecolor{bglight}{HTML}{F4F6F9}
+\definecolor{bgctrl}{HTML}{EBF1F6}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{slate}ENC-KK (2026) — Ústní příprava (Okruhy 1--14)}
+\fancyhead[R]{\footnotesize\color{slate}\leftmark}
+\fancyfoot[C]{\footnotesize\color{slate}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setcounter{secnumdepth}{0}
+\titleformat{\section}{\large\bfseries\color{navy}}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.5pt}
+\setlist[itemize]{leftmargin=1.15em,itemsep=0.8pt,topsep=0.8pt,parsep=0pt}
+
+\newtcolorbox{bod}[1]{
+  colback=white,
+  colframe=navy!45,
+  boxrule=0.4pt,
+  arc=1.5pt,
+  left=5pt,right=5pt,top=3pt,bottom=3pt,
+  breakable,
+  before skip=2pt,
+  after skip=2pt,
+  title={\small\textbf{#1}},
+  coltitle=navy,
+  colbacktitle=bglight,
+  toptitle=2pt,bottomtitle=2pt
+}
+
+\newcommand{\ctrlf}[2]{\colorbox{bgctrl}{\scriptsize\texttt{Ctrl+F}} \textbf{#1} $\rightarrow$ \texttt{#2}}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries\color{navy} Kyberkriminalita (ENC-KK 2026) — Ústní příprava}\\[1pt]
+  {\footnotesize\color{slate} Všech 14 oficiálních okruhů a 51 podbodů podle \texttt{Zkušební okruhy 2026.pdf} — stručně, jasně, bez vaty}\\
+  {\footnotesize\color{slate} Odkazy \colorbox{bgctrl}{\scriptsize\texttt{Ctrl+F}} míří na soubory ve složce \texttt{class/Předpisy/}.}
+\end{center}
+
+\vspace{2pt}
+
+% =====================================================================
+\section{Okruh 1: Úvod do kyberkriminality, počítačový systém a kyberprostor}
+
+\begin{bod}{Pojem a členění kyberkriminality}
+\begin{itemize}
+  \item \textbf{Definice:} trestná činnost, kde počítač/síť figuruje jako \textbf{předmět zájmu} (krádež dat), \textbf{prostředí/objekt} útoku (hacking, DDoS) nebo \textbf{nástroj} spáchání (phishing, podvod). \emph{Ne} krádež fyzického notebooku.
+  \item \textbf{Členění:} \emph{ryzí (computer-bound)} = bez PC nelze spáchat (\S~230--232 TZ) vs.\ \emph{tradiční přes internet (computer-facilitated)} = klasický zločin usnadněný PC (podvod, vydírání).
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Počítačový systém a data (právní a technické vymezení)}
+\begin{itemize}
+  \item \textbf{Technicky:} HW + SW (OS, aplikace, cloud) zpracovávající data; data = soubory, DB, logy, hesla, skripty.
+  \item \textbf{Právně:} počítačový systém (\textbf{\S~136a TZ}) = zařízení či propojená skupina zařízení provádějících automatické zpracování dat, \textbf{včetně dat} pro jejich provoz, použití, ochranu a údržbu (např.\ logy). EU definice počítačových údajů: \textbf{čl.~2 Směrnice 2013/40/EU}.
+  \item \ctrlf{TZ.pdf}{Počítačovým systémem} (\S~136a) \quad|\quad \ctrlf{Směrnice 2013\_40\_EU.pdf}{počítačovými údaji} (čl.~2)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Architektura a znaky kyberprostoru}
+\begin{itemize}
+  \item \textbf{Legální vymezení (ZKB):} digitální prostředí tvořené sítěmi elektronických komunikací, informačními systémy a dalšími technologiemi pro vznik, zpracování a výměnu informací. Vrstvy: \emph{Surface Web} (indexovaný), \emph{Deep Web} (neindexovaný, intranet, VPN), \emph{Dark Web} (anonymní sítě, např.\ Tor).
+  \item \textbf{Znaky (+ / $-$):} \textbf{decentralizovanost} (odolnost / nikdo ho neřídí), \textbf{globálnost} (rychlost / problém hranic), \textbf{otevřenost} (sdílení / snadné útoky), \textbf{interaktivita} a bohatost na informace (spolupráce / manipulace a dezinformace).
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 2: Působnost práva a mezinárodní jurisdikce v kyberprostoru}
+
+\begin{bod}{Limity teritoriality a státní suverenity}
+\begin{itemize}
+  \item Klasické právo končí na hranicích státu; internet hranice nezná (pachatel v ČR, server v DE, oběť v USA).
+  \item \textbf{Dva problémy:} (1) \emph{jurisdikce} (kdo smí stíhat $\rightarrow$ pozitivní kompetenční konflikt dvou států), (2) \emph{vymahatelnost a důkazy} (policie nesmí sama zasahovat na serverech v cizině — nutná mezinárodní spolupráce).
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Jurisdikční principy (veřejné i soukromé právo)}
+\begin{itemize}
+  \item \textbf{Teritorialita (\S~4 TZ):} trestný čin spáchán v ČR, pokud tu proběhla \emph{alespoň část jednání} nebo tu nastal/měl nastat \emph{následek}.
+  \item \textbf{Registrace (\S~5 TZ):} loď/letadlo registrované v ČR. \quad \textbf{Aktiv. personalita (\S~6 TZ):} čin občana ČR v cizině.
+  \item \textbf{Ochrana a pasiv. personalita (\S~7 TZ):} útok proti základním zájmům ČR nebo proti občanovi ČR.
+  \item \textbf{Univerzalita (\S~7--8 TZ):} nejzávažnější mezinárodně odsouzené zločiny (např.\ dětská pornografie, terorismus) bez ohledu na místo a občanství.
+  \item \textbf{Veřejné právo:} zásada \emph{lex fori} (stát aplikuje vlastní právo). \quad \textbf{Soukromé právo:} \emph{hraniční určovatelé} (volba práva, obvyklé bydliště spotřebitele, místo škody — např.\ Řím~I/II).
+  \item \ctrlf{TZ.pdf}{Zásada teritoriality} (\S~4--8 TZ)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Mezinárodní a evropská harmonizace}
+\begin{itemize}
+  \item \textbf{Budapešťská úmluva} (Rada Evropy, 2001): první globální smlouva o kyberkriminalitě (definice trestných činů, uchování dat, síť 24/7).
+  \item \textbf{EU:} \emph{směrnice} (např.\ 2013/40/EU o útocích na IS, NIS2) se musí \textbf{transponovat} do českých zákonů; \emph{nařízení} (GDPR, AI Act, CRA, DORA, DSA, e-Evidence) platí \textbf{přímo}.
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 3: Základy trestní odpovědnosti a trestního práva hmotného}
+
+\begin{bod}{Znaky skutkové podstaty trestného činu}
+\begin{itemize}
+  \item \textbf{Formální stránka:} čin naplňuje znaky uvedené v trestním zákoníku. \quad \textbf{Materiální stránka (subsidiarita / \emph{ultima ratio}, \S~12 odst.~2 TZ):} trestní právo se použije až jako poslední možnost u společensky škodlivých činů.
+  \item \textbf{4 obligatorní znaky:} \textbf{objekt} (chráněný zájem, např.\ bezpečnost dat), \textbf{objektivní stránka} (jednání + následek + příčinná souvislost), \textbf{subjekt} (pachatel: fyzická osoba 15+ a příčetná, nebo právnická osoba), \textbf{subjektivní stránka} (zavinění — úmysl/nedbalost, případně pohnutka).
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Zavinění v kyberprostoru (\S~15 a \S~16 TZ)}
+\begin{itemize}
+  \item \textbf{Úmysl (\S~15 TZ):} \emph{přímý} (chtěl porušit/ohrozit zájem) vs.\ \emph{nepřímý} (věděl, že může, a byl s tím srozuměn).
+  \item \textbf{Nedbalost (\S~16 TZ):} \emph{vědomá} (věděl, ale bez přiměřených důvodů spoléhal, že se to nestane) vs.\ \emph{nevědomá} (nevěděl, ačkoli vzhledem k okolnostem vědět měl a mohl) vs.\ \emph{hrubá nedbalost} (zjevná bezohlednost k zájmu).
+  \item \ctrlf{TZ.pdf}{Úmysl} (\S~15) \quad|\quad \ctrlf{TZ.pdf}{Nedbalost} (\S~16)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Trestní sankce a okolnosti vylučující protiprávnost}
+\begin{itemize}
+  \item \textbf{Sankce:} \emph{tresty} (odnětí svobody, peněžitý trest, zákaz činnosti, propadnutí věci/nástroje) + \emph{ochranná opatření}.
+  \item \textbf{Okolnosti vylučující protiprávnost (\S~28--32 TZ):} \emph{krajní nouze} (odvrácení přímo hrozícího nebezpečí), \emph{nutná obrana} (odvrácení přímo hrozícího/trvajícího útoku), \emph{svolení poškozeného} (např.\ smluvní penetrační test), \emph{oprávněné použití zbraně}, \emph{přípustné riziko}.
+  \item \ctrlf{TZ.pdf}{Nutná obrana} (\S~29) \quad|\quad \ctrlf{TZ.pdf}{Svolení poškozeného} (\S~30)
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 4: Trestné činy proti důvěrnosti, integritě a dostupnosti dat}
+
+\begin{bod}{Neoprávněný přístup a zásah do počítačového systému (\S~230 TZ)}
+\begin{itemize}
+  \item \textbf{\S~230 odst.~1:} neoprávněný přístup do systému \textbf{překonáním bezpečnostního opatření} (nejen exploit — i zneužití cizího/ponechaného hesla či podvodná registrace).
+  \item \textbf{\S~230 odst.~2:} neoprávněný zásah do systému/nosiče — (a) užití dat, (b) smazání/poškození/změna dat (ransomware, logy), (c) padělání dat, (d) vložení/přenos dat nebo jiný zásah (DDoS).
+  \item \textbf{Vyšší sazby:} odst.~3 (úmysl způsobit škodu / prospěch / omezit funkčnost), odst.~4 (organizovaná skupina, značná škoda, dopad na stát/\textbf{zdraví osob}), odst.~5 (škoda/prospěch velkého rozsahu).
+  \item \ctrlf{TZ.pdf}{Neoprávněný přístup} (\S~230 TZ)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Opatření a přechovávání hesla nebo hackerských nástrojů (\S~231 TZ)}
+\begin{itemize}
+  \item Kriminalizuje \textbf{výrobu, prodej, opatření si, držení či zpřístupnění} programů vytvořených/přizpůsobených ke spáchání \S~230 (malware, exploity, skimmery) nebo \textbf{hesel a přístupových kódů}, a to v úmyslu spáchat \S~230.
+  \item \emph{Chyták:} legální bezpečnostní nástroje (nmap, Wireshark) držené za účelem správy/pentestu nejsou trestné — rozhoduje úmysl.
+  \item \ctrlf{TZ.pdf}{Opatření a přechovávání} (\S~231 TZ)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Nedbalostní zásah (\S~232 TZ)}
+\begin{itemize}
+  \item Kdo \textbf{hrubým porušením povinnosti} (vyplývající ze zákona, zaměstnání, funkce) z nedbalosti způsobí neoprávněným zásahem do systému/dat \textbf{značnou škodu} nebo \textbf{vážnou poruchu} v činnosti státu/firmy.
+  \item \ctrlf{TZ.pdf}{z nedbalosti} (\S~232 TZ)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Škodlivý kód (Malware) a síťové útoky}
+\begin{itemize}
+  \item \textbf{Malware:} \emph{viry} (váží se na hostitelský soubor), \emph{červi} (šíří se sami po síti), \emph{trojské koně} (tváří se neškodně), \emph{ransomware} (zašifruje data a vydírá), \emph{spyware} (špehuje), \emph{rootkity} (skrývají přítomnost v OS/kernelu), \emph{keyloggery} (zachytávají stisky kláves).
+  \item \textbf{Útoky:} \emph{DDoS} (zahlcení služby z mnoha zdrojů — útok na dostupnost), \emph{sniffing} (odposlech paketů na síti), \emph{MITM} (Man-in-the-Middle — útočník sedí mezi komunikujícími stranami a odposlouchává/mění provoz).
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 5: Majetková a hospodářská kyberkriminalita (Podvody \& Platební prostředky)}
+
+\begin{bod}{Trestný čin podvodu a technické zásahy (\S~209 a \S~120 TZ)}
+\begin{itemize}
+  \item \textbf{Podvod (\S~209 TZ):} kdo sebe/jiného obohatí tím, že \textbf{uvede někoho v omyl}, využije omylu nebo zamlčí podstatné skutečnosti a způsobí na cizím majetku škodu.
+  \item \textbf{\S~120 TZ:} uvést v omyl či využít omylu lze i \textbf{technickým zásahem do dat} uložených v počítačovém systému (automatizovaný podvod, kde není na druhé straně člověk).
+  \item \ctrlf{TZ.pdf}{Podvod} (\S~209) \quad|\quad \ctrlf{TZ.pdf}{technického zařízení} (\S~120)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Formy podvodů v online prostředí}
+\begin{itemize}
+  \item \textbf{Phishing} (falešný e-mail/web pro krádež hesel a údajů o kartě; \emph{vishing} = hlasem, \emph{smishing} = SMS, \emph{spear phishing} = cílený).
+  \item \textbf{Bazarové a kurýrní podvody} (falešný kupující pošle odkaz na „přijetí platby“), \textbf{falešné e-shopy}, \textbf{nigerijské podvody} (slib dědictví/odměny), \textbf{blagging / CEO fraud} (falešný příkaz nadřízeného k převodu peněz), \textbf{investiční podvody} (deepfake/krypto).
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Platební prostředky a kryptoaktiva (\S~234 TZ)}
+\begin{itemize}
+  \item \textbf{\S~234 TZ:} neoprávněné opatření, padělání a pozměnění platebního prostředku (včetně platební karty, údajů z karty, elektronických peněz či tokenů). \emph{Skimming} = zkopírování magnetického proužku na bankomatu/terminálu.
+  \item \textbf{Kryptoaktiva:} v EU regulováno nařízením \textbf{MiCA} (EU 2023/1114 — licence poskytovatelů služeb, ochrana spotřebitele, boj proti zneužívání trhu); anonymita peněženek často zneužívána u ransomwaru a praní špinavých peněz.
+  \item \ctrlf{TZ.pdf}{platebního prostředku} (\S~234 TZ)
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 6: Mravnostní trestná činnost, kyberšikana a hate crime v síti}
+
+\begin{bod}{Mravnostní trestné činy vůči dětem (\S~192, \S~193, \S~193b TZ)}
+\begin{itemize}
+  \item \textbf{\S~192 TZ:} výroba a jiné nakládání s \textbf{dětskou pornografií} (včetně přechovávání a vědomého získávání přístupu přes internet).
+  \item \textbf{\S~193 TZ:} zneužití dítěte k výrobě pornografie. \quad \textbf{\S~193b TZ:} \textbf{navazování nedovolených kontaktů s dítětem} (pachatel navrhuje osobní schůzku dítěti mladšímu 15 let za účelem spáchání mravnostního činu).
+  \item \ctrlf{TZ.pdf}{dětskou pornografií} (\S~192) \quad|\quad \ctrlf{TZ.pdf}{nedovolených kontaktů} (\S~193b)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Kybergrooming a sexting}
+\begin{itemize}
+  \item \textbf{Kybergrooming:} dlouhodobá psychická manipulace dítěte online za účelem získání důvěry a následné schůzky, fotek či zneužití (právně často \S~193b TZ, příp.\ vydírání / sextortion).
+  \item \textbf{Sexting:} dobrovolné či nedobrovolné zasílání erotických fotek/zpráv; u osob pod 18 let může i jejich vlastní sdílení či přeposílání druhým naplňovat znaky \textbf{dětské pornografie (\S~192 TZ)}.
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Kyberšikana, pronásledování a hate crime}
+\begin{itemize}
+  \item \textbf{Kyberšikana:} opakované ubližování online (ponižování, zveřejňování fotek, vyloučení) — nemá jediný paragraf, posuzuje se podle jednání: vydírání (\S~175), nebezpečné vyhrožování (\S~353), pomluva (\S~184), \textbf{nebezpečné pronásledování / cyberstalking (\S~354 TZ)}.
+  \item \textbf{Hate crime / nenávistné projevy:} hanobení národa, rasy, přesvědčení (\S~355 TZ), podněcování k nenávisti (\S~356 TZ), schvalování trestného činu (\S~365 TZ).
+  \item \ctrlf{TZ.pdf}{Nebezpečné pronásledování} (\S~354) \quad|\quad \ctrlf{TZ.pdf}{Podněcování k nenávisti} (\S~356)
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 7: Trestné činy proti soukromí, tajemství zpráv a osobním údajům}
+
+\begin{bod}{Porušení tajemství dopravovaných zpráv (\S~182 TZ)}
+\begin{itemize}
+  \item Úmyslné narušení tajemství \textbf{datové, hlasové či obrazové komunikace} a neveřejného přenosu dat (e-mail v přenosu, chat, odposlech komunikace — sniffing/MITM).
+  \item Přísnější sazba pro \textbf{zaměstnance poskytovatele (ISP/operátora)} nebo člena organizované skupiny.
+  \item \ctrlf{TZ.pdf}{dopravovaných zpráv} (\S~182 TZ)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Porušení tajemství dokumentů uchovávaných v soukromí (\S~183 TZ)}
+\begin{itemize}
+  \item Narušení tajemství \textbf{uložených} písemností, fotografií, videí či dat v počítači nebo na nosiči, určené k tomu, aby nebyly veřejné (rozdíl oproti \S~182: \S~182 chrání data \emph{v přenosu}, \S~183 \emph{uložená}).
+  \item \ctrlf{TZ.pdf}{uchovávaných v soukromí} (\S~183 TZ)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Neoprávněné nakládání s osobními údaji (\S~180 TZ)}
+\begin{itemize}
+  \item Trestněprávní postih při neoprávněném zpracování, zveřejnění či zpřístupnění osobních údajů shromážděných \textbf{při výkonu veřejné moci} nebo \textbf{z povolání/zaměstnání} (např.\ policista/úředník/lékař vynese databázi klientů či pacientů).
+  \item \ctrlf{TZ.pdf}{Neoprávněné nakládání s osobními údaji} (\S~180 TZ)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Soukromoprávní a ústavní ochrana soukromí}
+\begin{itemize}
+  \item \textbf{Listina základních práv a svobod:} čl.~7 (nedotknutelnost osoby a soukromí), čl.~10 (lidská důstojnost, ochrana před shromažďováním údajů), čl.~13 (listovní tajemství a tajemství zpráv).
+  \item \textbf{Občanský zákoník (\S~81 a násl. OZ):} ochrana osobnosti (soukromí, podoba, hlas, písemnosti) — možnost žádat upuštění od zásahu, odstranění následků a přiměřené zadostiučinění (náhradu nemajetkové újmy).
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 8: Vyšetřování kyberkriminality, elektronické důkazy a e-Evidence}
+
+\begin{bod}{Specifika digitální stopy}
+\begin{itemize}
+  \item \textbf{Nehmotnost} (existuje jako bity), \textbf{snadná odstranitelnost/změnitelnost} (logy lze smazat skriptem za sekundu), \textbf{nízká životnost} (rotace logů, dočasná RAM, DHCP záznamy) $\rightarrow$ nutnost rychlého zajištění a \textbf{hashování} (integrita důkazu, \emph{chain of custody}).
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Stadia trestního řízení a úkony OČTŘ}
+\begin{itemize}
+  \item \textbf{Postup před zahájením trestního stíhání (prověřování)} $\rightarrow$ \textbf{sdělení obvinění (\S~160 TŘ)} (zahájení stíhání konkrétní osoby) $\rightarrow$ \textbf{vyšetřování} $\rightarrow$ \textbf{obžaloba} $\rightarrow$ \textbf{hlavní líčení a rozsudek} $\rightarrow$ \textbf{opravné prostředky} (odvolání, dovolání).
+  \item \textbf{Klíčové nástroje OČTŘ:} odposlech a záznam telekomunikačního provozu (\textbf{\S~88 TŘ}, nařizuje soudce), sledování osob a věcí (\textbf{\S~158d TŘ}), uchování a vydání počítačových dat (\S~7b TŘ).
+  \item \ctrlf{trestní řád.pdf}{§ 160} \quad|\quad \ctrlf{trestní řád.pdf}{§ 88} \quad|\quad \ctrlf{trestní řád.pdf}{§ 158d}
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Nařízení e-Evidence (EU 2023/1543)}
+\begin{itemize}
+  \item Umožňuje justičním orgánům jednoho členského státu EU žádat elektronické důkazy (údaje o účastníkovi, provozní data, obsah) \textbf{přímo od poskytovatele služeb} v jiném státě EU.
+  \item \textbf{Nástroje a lhůty:} \textbf{Evropský vydávací příkaz (EPOC)} — lhůta \textbf{10~dnů} (v naléhavém případě \textbf{8~hodin}); \textbf{Evropský uchovávací příkaz (EPOC-PR)} — zmrazení dat až na 60~dnů proti smazání. Za nesplnění hrozí sankce.
+  \item \ctrlf{eEvidence.pdf}{Evropský vydávací příkaz} \quad|\quad \ctrlf{eEvidence.pdf}{8 hodin}
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Institucionální a mezinárodní spolupráce}
+\begin{itemize}
+  \item \textbf{V ČR:} \textbf{NCTEKK} Policie ČR (vyšetřování kyberkriminality), \textbf{NÚKIB} (kyberbezpečnost), \textbf{GovCERT.CZ} (vládní CERT — veřejná správa/regulované subjekty), \textbf{CSIRT.CZ} (národní CERT — ostatní subjekty v ČR).
+  \item \textbf{Mezinárodně:} \textbf{Europol (EC3)} (analýza, koordinace policie), \textbf{Eurojust} (spolupráce státních zástupců/soudů), \textbf{síť 24/7 Budapešťské úmluvy} (rychlá výměna dat a uchování stop).
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 9: Právní úprava kybernetické bezpečnosti v ČR a EU (ZKB \& NIS 2)}
+
+\begin{bod}{Nový zákon o kybernetické bezpečnosti (č.\ 264/2025 Sb.) a NIS 2}
+\begin{itemize}
+  \item Zákon č.\ \textbf{264/2025~Sb.} (účinný od listopadu 2025, nahradil 181/2014~Sb.) je českou transpozicí evropské směrnice \textbf{NIS~2 (EU 2022/2555)}.
+  \item Důvod: výrazné rozšíření počtu regulovaných organizací (z úzkého okruhu na tisíce firem), přísnější sankce, odpovědnost vedení a jednotná pravidla napříč EU.
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Poskytovatelé regulovaných služeb (dvourychlostní režim)}
+\begin{itemize}
+  \item Dopadá na \textbf{střední a velké podniky} (50+ zaměstnanců / obrat 10+ mil.\ EUR) v klíčových odvětvích (vyhláška 408/2025~Sb.: energetika, zdravotnictví, doprava, finance, veřejná správa, digitální infrastruktura aj.).
+  \item \textbf{Dvourychlostní režim:} \emph{režim vyšších povinností} (přísnější opatření, např.\ vyhláška 409/2025~Sb.) vs.\ \emph{režim nižších povinností} (základní minimum, vyhláška 410/2025~Sb.). Základní povinnosti: samoregistrace / nahlášení kontaktních údajů, stanovení rozsahu, bezpečnostní opatření, hlášení incidentů.
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Bezpečnostní opatření a řízení dodavatelů}
+\begin{itemize}
+  \item \textbf{Organizační:} ISMS (systém řízení bezpečnosti), governance / role a odpovědnost vedení, řízení rizik, bezpečnost lidských zdrojů, kontinuita činností, řízení dodavatelů.
+  \item \textbf{Technická:} šifrování, řízení přístupů a identit (MFA), logování a detekce událostí, segmentace sítí, zálohování a obnova.
+  \item \textbf{Prověřování dodavatelů:} NÚKIB může u poskytovatelů \emph{strategicky významných služeb} hodnotit rizikovost dodavatelského řetězce a případně omezit či zakázat rizikové technologie.
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Incident management a stav kybernetického nebezpečí}
+\begin{itemize}
+  \item \textbf{Událost} = možný problém bez reálného dopadu vs.\ \textbf{Incident} = skutečné narušení bezpečnosti/provozu.
+  \item \textbf{Hlášení incidentů NÚKIBu:} prvotní hlášení \textbf{do 24~hodin} od zjištění (následně upřesnění do 72~h a závěrečná zpráva).
+  \item \textbf{Opatření NÚKIB:} výstraha (info veřejnosti), varování (hrozba/zranitelnost), reaktivní opatření (povinný zásah proti incidentu), ochranné opatření (preventivní). \textbf{Stav kybernetického nebezpečí (\S~37 ZKB):} vyhlašuje ředitel NÚKIB při značném ohrožení/narušení bezpečnosti (až na 30~dní, lze prodloužit).
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 10: Sektorová regulace kybernetické bezpečnosti (DORA \& CRA)}
+
+\begin{bod}{Nařízení DORA (EU 2022/2554) — finanční sektor}
+\begin{itemize}
+  \item Jednotná pravidla pro digitální provozní odolnost bank, pojišťoven, obchodníků s cennými papíry, krypto poskytovatelů (použitelné od 17.~1.~2025).
+  \item \textbf{5 pilířů DORA:} (1) řízení ICT rizik, (2) hlášení závažných ICT incidentů, (3) testování digitální odolnosti (včetně penetračních testů), (4) řízení rizik třetích stran, (5) sdílení informací o hrozbách.
+  \item \ctrlf{DORA.pdf}{řízení rizik}
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Řízení ICT dodavatelů ve finančním sektoru}
+\begin{itemize}
+  \item Finanční instituce musí vést \textbf{registr informací} o smlouvách s ICT dodavateli, hlídat koncentrační riziko (např.\ závislost na jednom cloudu), mít ve smlouvách právo na \textbf{audity a inspekce} a zpracovanou \textbf{exit strategii} (jak bezpečně přejít jinam při výpadku dodavatele).
+  \item Kritičtí dodavatelé (velcí cloud provideři) podléhají přímému dohledu evropských finančních orgánů.
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Akt o kybernetické odolnosti — CRA (EU 2024/2847)}
+\begin{itemize}
+  \item Nařízení pro \textbf{produkty s digitálními prvky} (HW + SW uváděný na trh EU — IoT, routery, aplikace, OS). Výjimky: např.\ zdravotnické prostředky, auta, open-source vyvíjený nekomerčně.
+  \item \textbf{Role:} \emph{výrobce} (navrhuje, vyrábí, nese plnou odpovědnost), \emph{dovozce}, \emph{distributor} — dovozce/distributor se stává výrobcem (\textbf{čl.~21 CRA}), pokud produkt uvede pod svým jménem nebo ho podstatně změní.
+  \item \textbf{Požadavky a posuzování shody:} \emph{Security by Design \& by Default} (žádná výchozí slabá hesla, bezpečnostní aktualizace po dobu podpory, hlášení aktivně zneužívaných zranitelností ENISA). Podle rizikovosti produktu: \emph{samoposouzení} (běžné produkty) vs.\ \emph{Oznámený subjekt} (kritické/důležité produkty) $\rightarrow$ \textbf{označení CE}.
+  \item \ctrlf{CRA.pdf}{považován za výrobce} (čl.~21) \quad|\quad \ctrlf{CRA.pdf}{PŘÍLOHA I}
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 11: Obecné nařízení o ochraně osobních údajů (GDPR)}
+
+\begin{bod}{Pojmy a působnost GDPR (EU 2016/679)}
+\begin{itemize}
+  \item \textbf{Osobní údaj:} jakákoli informace o identifikované nebo identifikovatelné fyzické osobě (jméno, e-mail, IP adresa, cookies, zdravotní záznam). \textbf{Zvláštní kategorie (čl.~9):} zdraví, biometrie, rasa, politika aj. (přísnější ochrana).
+  \item \textbf{Role:} \emph{subjekt údajů} (člověk), \emph{správce} (určuje účel a prostředky), \emph{zpracovatel} (zpracovává pro správce, např.\ cloud/účetní).
+  \item \textbf{Územní působnost (čl.~3):} platí v EU i pro firmy mimo EU, které nabízejí zboží/služby lidem v EU nebo sledují jejich chování.
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Zásady (čl.~5) a právní tituly zpracování (čl.~6)}
+\begin{itemize}
+  \item \textbf{Zásady (čl.~5):} zákonnost, korektnost, transparentnost; \textbf{účelové omezení}; \textbf{minimalizace údajů}; přesnost; omezení uložení; \textbf{integrita a důvěrnost}; odpovědnost.
+  \item \textbf{6 právních titulů (čl.~6):} (a) \textbf{souhlas}, (b) \textbf{plnění smlouvy}, (c) \textbf{právní povinnost}, (d) životně důležitý zájem, (e) veřejný zájem / výkon veřejné moci, (f) \textbf{oprávněný zájem} (s testem vyváženosti). Bez jednoho z nich nelze data zpracovávat!
+  \item \ctrlf{GDPR.pdf}{Článek 5} \quad|\quad \ctrlf{GDPR.pdf}{Článek 6}
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Práva subjektů údajů (čl.~15--22)}
+\begin{itemize}
+  \item Právo na \textbf{přístup} (kopie dat), \textbf{opravu}, \textbf{výmaz} (\emph{být zapomenut}), \textbf{omezení zpracování}, \textbf{přenositelnost} údajů, \textbf{námitku} (proti přímému marketingu/oprávněnému zájmu) a právo nebýt předmětem čistě \textbf{automatizovaného rozhodování/profilování (čl.~22)}.
+  \item \ctrlf{GDPR.pdf}{Článek 17} (výmaz) \quad|\quad \ctrlf{GDPR.pdf}{Článek 22} (automatizované rozhodování)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Bezpečnost, incidenty a dozor}
+\begin{itemize}
+  \item \textbf{Bezpečnost (čl.~32):} technická a organizační opatření (šifrování, pseudonymizace, řízení přístupů, testování).
+  \item \textbf{Hlášení incidentu (čl.~33):} správce hlásí porušení zabezpečení \textbf{ÚOOÚ do 72~hodin} od zjištění (při vysokém riziku i přímo dotčeným lidem — čl.~34).
+  \item \textbf{Dozor:} \textbf{ÚOOÚ} (Úřad pro ochranu osobních údajů) — vysoké správní pokuty (až 20~mil.\ EUR nebo 4~\% celosvětového obratu).
+  \item \ctrlf{GDPR.pdf}{Článek 32} \quad|\quad \ctrlf{GDPR.pdf}{Článek 33}
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 12: Autorské právo a nehmotné statky v IT}
+
+\begin{bod}{Autorskoprávní ochrana v IT}
+\begin{itemize}
+  \item \textbf{Předmět:} jedinečný výsledek tvůrčí činnosti \textbf{fyzické osoby} (člověka) vyjádřený v jakékoli objektivně vnímatelné podobě — ochrana vzniká \textbf{neformálně} (okamžikem vytvoření, bez registrace).
+  \item \textbf{Počítačové programy (\S~65 AZ):} chráněny jako \emph{díla literární} (zdrojový i strojový kód, ne samotná myšlenka/algoritmus). \textbf{Databáze:} chráněny autorsky (tvůrčí struktura) nebo zvláštním právem pořizovatele (podstatná investice).
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Dualismus autorského práva}
+\begin{itemize}
+  \item \textbf{Osobnostní práva:} právo být uveden jako autor, nedotknutelnost díla — \textbf{nepřevoditelná}, nelze se jich vzdát, zanikají smrtí autora.
+  \item \textbf{Majetková práva:} právo dílo užít a udělit licenci (např.\ rozmnožovat, šířit, prodávat) — trvají po život autora + \textbf{70~let po jeho smrti}.
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Zvláštní režimy děl v IT}
+\begin{itemize}
+  \item \textbf{Zaměstnanecké dílo:} vytvořeno ke splnění povinností z pracovního poměru $\rightarrow$ majetková práva vykonává \textbf{zaměstnavatel} (programy na objednávku se v ČR posuzují jako zaměstnanecká díla, není-li sjednáno jinak!).
+  \item \textbf{Školní dílo:} vytvořeno studentem ke splnění studijních povinností (např.\ bakalářka) — autorem je student, škola má právo dílo nevýdělečně užít.
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Omezení autorského práva (třístupňový test, citace)}
+\begin{itemize}
+  \item \textbf{Třístupňový test (\S~29 AZ):} zákonné výjimky platí jen (1) ve zvláštních případech, (2) nejsou v rozporu s běžným užitím díla a (3) nepřiměřeně nepoškozují oprávněné zájmy autora.
+  \item \textbf{Zákonné licence a citace (\S~31 AZ):} právo citovat v odůvodněné míře s uvedením autora, zdroje a názvu díla; u SW též záložní kopie či nezbytná dekompilace pro interoperabilitu.
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Civilní sankce a trestný čin podle \S~270 TZ}
+\begin{itemize}
+  \item \textbf{Civilně:} zdržení se zásahu, odstranění následků, náhrada škody a \textbf{bezdůvodné obohacení} (typicky \textbf{dvojnásobek obvyklé licenční odměny}).
+  \item \textbf{Trestně (\S~270 TZ):} úmyslný zásah do autorských práv, který je \textbf{„nikoli nepatrný“} (při nedbalosti nebo drobnosti jen civilní cesta).
+  \item \ctrlf{TZ.pdf}{autorskému dílu} (\S~270 TZ)
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 13: Odpovědnost poskytovatelů služeb (DSA) a antispam}
+
+\begin{bod}{Právní rámec zprostředkovatelských služeb (DSA \& 480/2004 Sb.)}
+\begin{itemize}
+  \item Český zákon č.\ \textbf{480/2004~Sb.} (některé služby informační společnosti) + přímo použitelné evropské \textbf{Nařízení o digitálních službách — DSA (EU 2022/2065)}.
+  \item \textbf{Kategorizace zprostředkovatelů:} (1) \emph{prostý přenos (mere conduit — ISP)}, (2) \emph{mezipaměť (caching)}, (3) \emph{hosting} (cloud, webhosting), (4) \emph{online platformy} (sociální sítě, tržiště), (5) \textbf{VLOPs/VLOSEs} (velmi velké platformy/vyhledávače nad 45~mil.\ uživatelů v EU — nejpřísnější pravidla).
+  \item \ctrlf{DSA.pdf}{prostý přenos}
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Doktrína „Bezpečného přístavu“ (Safe Harbor)}
+\begin{itemize}
+  \item Poskytovatel \textbf{neodpovídá za nelegální obsah nahraný uživateli}, pokud je pasivní/neutrální, o protiprávnosti \textbf{nevěděl} a jakmile se o ní dozvěděl (\emph{notice and action}), bez zbytečného odkladu obsah \textbf{odstranil nebo znepřístupnil}.
+  \item \textbf{Žádná obecná povinnost dohledu} (čl.~8 DSA — platforma nemusí preventivně šmírovat každého uživatele) + \textbf{pravidlo Dobrého samaritána} (čl.~7 DSA — když platforma dobrovolně hledá nelegální obsah v dobré víře, neztratí tím ochranu Safe Harbor).
+  \item \ctrlf{DSA.pdf}{obecná povinnost dohledu}
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Moderování obsahu a systémová rizika}
+\begin{itemize}
+  \item Povinnost snadno dostupného mechanismu \textbf{oznamování a přijímání opatření} (\emph{notice and action}), odůvodnění smazání/banu (\emph{statement of reasons}), interní vyřizování stížností a transparentnost doporučovacích algoritmů.
+  \item \textbf{VLOPs/VLOSEs:} navíc musí posuzovat a zmírňovat \textbf{systémová rizika} (dezinformace, ohrožení voleb, manipulace, ochrana dětí) a podstupovat nezávislé audity.
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Antispamová regulace, dark patterns a dozor}
+\begin{itemize}
+  \item \textbf{Antispam (\S~7 zákona 480/2004~Sb.):} obchodní sdělení e-mailem/SMS jen se \textbf{souhlasem (opt-in)} nebo stávajícímu zákazníkovi (obdobné zboží) + vždy snadné odhlášení a jasná identifikace odesílatele.
+  \item \textbf{DSA — dark patterns \& cílená reklama:} zákaz klamavých rozhraní (manipulace uživatelů při souhlasu), zákaz cílené reklamy založené na \emph{citlivých údajích} (čl.~9 GDPR) nebo cílené na \emph{nezletilé}.
+  \item \textbf{Dozor v ČR:} \textbf{ÚOOÚ} (spam/osobní údaje) a \textbf{ČTÚ} (digitální koordinátor pro DSA, elektronické komunikace).
+\end{itemize}
+\end{bod}
+
+% =====================================================================
+\section{Okruh 14: Regulace Umělé inteligence (EU AI Act)}
+
+\begin{bod}{Akt o umělé inteligenci — AI Act (EU 2024/1689)}
+\begin{itemize}
+  \item První komplexní právní rámec AI na světě — cílem je bezpečná, transparentní a důvěryhodná AI chránící základní práva, zdraví a demokracii. Platí pro každého, kdo dodává nebo nasazuje AI s výstupem používaným v EU (i mimo EU).
+  \item \textbf{Definice AI systému (čl.~3):} strojový systém navržený tak, aby fungoval s určitou mírou \textbf{autonomie}, dokázal se adaptovat a ze vstupů \textbf{odvozoval výstupy} (predikce, obsah, doporučení, rozhodnutí) ovlivňující fyzické či virtuální prostředí.
+  \item \ctrlf{AI ACT.pdf}{systémem AI} (čl.~3)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Pyramida rizik AI a zakázané praktiky (čl.~5)}
+\begin{itemize}
+  \item \textbf{4 úrovně:} (1) \textbf{nepřijatelné riziko} (zakázáno), (2) \textbf{vysoce rizikové} (přísná regulace), (3) \textbf{omezené riziko} (transparentnost — chatboti, deepfake, čl.~50), (4) \textbf{minimální riziko} (bez zvláštních povinností).
+  \item \textbf{Zakázané praktiky (čl.~5):} \emph{sociální skórování}, \emph{biometrická identifikace v reálném čase} na veřejnosti (s úzkými výjimkami policie), \emph{podprahová/škodlivá manipulace} a zneužívání zranitelnosti, \emph{odvozování emocí ve školách a na pracovišti}, neřízené scrapeování obličejů.
+  \item \ctrlf{AI ACT.pdf}{odvozování emocí} (čl.~5) \quad|\quad \ctrlf{AI ACT.pdf}{Článek 50}
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Vysoce rizikové AI systémy (čl.~6 + Příloha III)}
+\begin{itemize}
+  \item \textbf{Oblasti:} biometrie, \textbf{kritická infrastruktura}, vzdělávání, \textbf{zaměstnanost/nábor} (třídění CV), \textbf{veřejné dávky a úvěry}, justice, prosazování práva, migrace.
+  \item \textbf{Povinnosti poskytovatele (čl.~9--15):} řízení rizik, kvalitní nediskriminační data, technická dokumentace, automatické logy, transparentnost, \textbf{lidský dohled}, přesnost, robustnost a kyberbezpečnost.
+  \item \textbf{Povinnosti provozovatele / zavádějícího subjektu (čl.~26):} používat podle návodu, zajistit lidský dohled, hlídat vstupní data, uchovávat logy (min.\ 6~měsíců), informovat dotčené osoby; \textbf{veřejný orgán} navíc FRIA (\textbf{čl.~27}) a registrace (\textbf{čl.~49}).
+  \item \ctrlf{AI ACT.pdf}{PŘÍLOHA III} \quad|\quad \ctrlf{AI ACT.pdf}{Povinnosti zavádějících subjektů} (čl.~26)
+\end{itemize}
+\end{bod}
+
+\begin{bod}{Generativní AI, GPAI a institucionální rámec}
+\begin{itemize}
+  \item \textbf{GPAI (modely AI pro obecné účely, např.\ LLM):} povinnosti technické dokumentace, souladu s autorským právem a shrnutí trénovacích dat; modely se \emph{systémovým rizikem} navíc povinné hodnocení modelů a testování (red-teaming).
+  \item \textbf{Instituce:} na úrovni EU \textbf{AI Office} (Evropský úřad pro umělou inteligenci) a \textbf{AI Board}; v ČR dozorové orgány (podle gesce, zapojení např.\ ČTÚ, ÚOOÚ, ČNB, ČOI — postupný náběh pravidel 2025--2027).
+  \item \ctrlf{AI ACT.pdf}{obecné účely}
+\end{itemize}
+\end{bod}
+
+\end{document}
